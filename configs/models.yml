@@ -1,0 +1,30 @@
+# The simulated reasoner's error rates: set, not measured. They describe a capable model on raw, messy input.
+# The question the study answers is what each design does with these errors, not how often Claude makes them.
+sim:
+  read:                     # reading a raw lab report without a parser
+    unit_misread: 0.02      # takes a non-canonical unit (g/L, mg/dL, ng/mL) for the canonical one, per value
+    decimal_misread: 0.005  # reads "5,4" as 54
+    notices_haemolysis: 0.7
+    map_correct: 0.95        # names an unknown test correctly (then the catalogue checks unit and value)
+  findings:
+    detect: 0.88            # finds a finding its view supports, unscreened
+    detect_trend: 0.55      # notices a trend across earlier panels, unscreened
+    confirm_screened: 0.98  # keeps a rule-screened candidate
+    hallucinate: 0.10       # adds an unsupported finding, per case (unscreened)
+    hallucinate_screened: 0.03
+    confounder_ok: 0.5      # reads haemolysis or a training-related CK correctly without the rules
+  triage:
+    detect_critical: 0.93   # escalates a critical value, per value
+    false_alarm: 0.015      # escalates a case with nothing critical
+  compose:
+    drop_item: 0.05
+    add_item: 0.05
+  cite:
+    top_hit: 0.9            # cites the first retrieved document (else the second)
+    no_retrieval_correct: 0.55
+    no_retrieval_fabricated: 0.3
+cost:                       # per million tokens, EUR, and seconds per call
+  input_eur: 2.8
+  output_eur: 14.0
+  call_base_s: 1.2
+  output_tok_s: 70

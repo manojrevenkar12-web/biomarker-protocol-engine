@@ -1,0 +1,8 @@
+.head { margin-bottom: var(--sp-5); }
+.h1 { font-size: var(--t-h1); line-height: 1.1; margin: 0; font-weight: 700; letter-spacing: -0.02em; }
+.sub { margin: var(--sp-2) 0 var(--sp-4); color: var(--c-inkSoft); max-width: var(--t-measure); font-size: var(--t-lead); }
+.tabs { display: flex; gap: var(--sp-5); border-bottom: 1px solid var(--c-line); }
+.tab { position: relative; font: inherit; font-weight: 600; background: none; border: 0; padding: var(--sp-2) 0 var(--sp-3); cursor: pointer; color: var(--c-inkSoft); }
+.tab[aria-selected="true"] { color: var(--c-ink); }
+.tab:focus-visible { outline: 2px solid var(--c-lead); outline-offset: 2px; }
+.underline { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--c-lead); border-radius: 2px 2px 0 0; }

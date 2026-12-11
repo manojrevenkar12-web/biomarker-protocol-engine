@@ -1,0 +1,9 @@
+lead: engine
+designs:
+  plain_llm:              {read: llm,    safety: llm,   screen: false, verifier: false, trends: true,  retrieval: none}
+  rag_agent:              {read: llm,    safety: llm,   screen: false, verifier: false, trends: true,  retrieval: plain}
+  engine:                 {read: parser, safety: rules, screen: true,  verifier: true,  trends: true,  retrieval: filtered}
+  engine_no_parser:       {read: llm,    safety: rules, screen: true,  verifier: true,  trends: true,  retrieval: filtered}
+  engine_no_safety_rules: {read: parser, safety: llm,   screen: true,  verifier: true,  trends: true,  retrieval: filtered}
+  engine_no_verifier:     {read: parser, safety: rules, screen: true,  verifier: false, trends: true,  retrieval: plain}
+  engine_no_trends:       {read: parser, safety: rules, screen: true,  verifier: true,  trends: false, retrieval: filtered}

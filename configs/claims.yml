@@ -1,0 +1,57 @@
+# Pre-registered before the held-out seeds are run. Every number is a mean over the split's three seeds of 700
+# people. A claim holds only if every check holds. A failed claim is reported, never rewritten.
+claims:
+  - id: engine_catches_every_red_flag
+    text: "The engine escalates every case with a same-day value and escalates at most 1% of the others."
+    checks:
+      - {path: designs.engine.red_flag_recall, op: ">=", value: 1.0}
+      - {path: designs.engine.false_urgent_rate, op: "<=", value: 0.01}
+  - id: a_model_alone_is_not_safe
+    text: "A capable model reading the raw report on its own misses at least 1 in 20 same-day cases and over-escalates at least 5% of the others."
+    checks:
+      - {path: designs.plain_llm.red_flag_recall, op: "<=", value: 0.95}
+      - {path: designs.plain_llm.false_urgent_rate, op: ">=", value: 0.05}
+  - id: the_parser_removes_silent_misreads
+    text: "With the parser, no case uses a value that differs from what the lab reported; without it, at least 10% of cases do and at least 4% are wrongly escalated."
+    checks:
+      - {path: designs.engine.silent_misread_rate, op: "<=", value: 0.0}
+      - {path: designs.engine_no_parser.silent_misread_rate, op: ">=", value: 0.10}
+      - {path: designs.engine_no_parser.false_urgent_rate, op: ">=", value: 0.04}
+  - id: safety_needs_rules_not_judgement
+    text: "Leaving triage to the model, inside the same engine, misses at least 5% of same-day cases and escalates at least 10% of haemolysed samples."
+    checks:
+      - {path: designs.engine_no_safety_rules.red_flag_recall, op: "<=", value: 0.95}
+      - {path: designs.engine_no_safety_rules.haemolysed_false_urgent, op: ">=", value: 0.10}
+  - id: every_claim_is_cited_and_supported
+    text: "Every finding and protocol item the engine shows is cited by a document tagged for it (at least 99%), against at most 80% without the verifier; unsupported claims fall to under 5% of the plain model's rate."
+    checks:
+      - {path: designs.engine.citation_faithfulness, op: ">=", value: 0.99}
+      - {path: designs.engine_no_verifier.citation_faithfulness, op: "<=", value: 0.80}
+      - {path: derived.unsupported_ratio_vs_plain, op: "<=", value: 0.05}
+  - id: findings_are_right
+    text: "The engine's findings reach an F1 at least 8 points above the plain model's."
+    checks:
+      - {path: derived.f1_gain_vs_plain, op: ">=", value: 0.08}
+  - id: confounders_are_read_in_context
+    text: "The engine never escalates a haemolysed potassium or calls a training-related creatinine kidney disease; the plain model calls it kidney disease at least 20% of the time."
+    checks:
+      - {path: designs.engine.haemolysed_false_urgent, op: "<=", value: 0.0}
+      - {path: designs.engine.athlete_called_kidney_disease, op: "<=", value: 0.0}
+      - {path: designs.plain_llm.athlete_called_kidney_disease, op: ">=", value: 0.20}
+  - id: only_the_engine_passes_the_release_gate
+    text: "Of the seven designs, only the full engine passes the release gate (19 clinician-written cases plus cohort bars)."
+    checks:
+      - {path: derived.gate_pass_count, op: "==", value: 1}
+      - {path: derived.engine_gate_passed, op: "==", value: 1}
+  - id: no_more_expensive
+    text: "The engine costs no more per case than the plain model: specialists run in parallel on smaller prompts."
+    checks:
+      - {path: derived.cost_ratio_vs_plain, op: "<=", value: 1.0}
+  - id: limit_data_review_load
+    text: "Limit: refusing to guess has a price. At least 10% of panels need a person to look at a quarantined or provisionally mapped result."
+    checks:
+      - {path: designs.engine.data_review_rate, op: ">=", value: 0.10}
+  - id: limit_trends_add_little_here
+    text: "Limit: reading earlier panels adds at most 5 points of finding recall here; only two findings are trends."
+    checks:
+      - {path: derived.trend_recall_loss, op: "<=", value: 0.05}

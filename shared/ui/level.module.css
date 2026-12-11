@@ -1,0 +1,5 @@
+.badge { display: inline-flex; align-items: center; gap: var(--sp-1); font-size: var(--t-small); font-weight: 600; padding: 2px var(--sp-2); border-radius: var(--r-sm); white-space: nowrap; }
+.urgent { color: var(--c-urgent); background: var(--c-urgentSoft); }
+.physician { color: var(--c-physician); background: var(--c-physicianSoft); }
+.none { color: var(--c-clear); background: var(--c-clearSoft); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

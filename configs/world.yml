@@ -1,0 +1,38 @@
+# The simulated cohort. Prevalences and effect ranges are illustrative, chosen so every finding and every safety
+# path occurs often enough to measure; they are not epidemiology.
+seeds: {dev: [11, 12, 13], heldout: [73, 74, 75]}
+users: 700
+draws: [1, 3]                      # panels per person; earlier panels are the history
+labs: {fr_csv: 0.38, hl7: 0.32, es_json: 0.2, de_csv: 0.1}    # de_csv: the newest partner, not fully mapped yet
+missing_test: 0.04                 # a panel without a given test
+noise: 0.03                        # multiplicative measurement noise
+haemolysis: 0.05                   # latest panel haemolysed: potassium reported high, with a flag
+female: 0.5
+age: [24, 72]
+conditions:                        # prevalence, then {biomarker: [low, high]} set in canonical units
+  prediabetes:      [0.12, {glucose: [5.7, 6.6], hba1c: [5.8, 6.3], insulin: [10, 20]}]
+  diabetes:         [0.03, {hba1c: [6.6, 8.0], glucose: [7.2, 9.5], insulin: [12, 25]}]
+  glycaemic_drift:  [0.06, {}]
+  insulin_resistant: [0.10, {insulin: [12, 26], glucose: [5.1, 5.5]}]
+  high_ldl:         [0.20, {ldl: [3.5, 4.7], apob: [1.05, 1.45], chol_total: [5.6, 6.9]}]
+  very_high_ldl:    [0.02, {ldl: [5.0, 6.5], apob: [1.4, 1.9], chol_total: [7.0, 8.8]}]
+  low_hdl:          [0.08, {hdl: [0.7, 0.95]}]
+  high_tg:          [0.10, {tg: [1.9, 4.2]}]
+  high_lpa:         [0.15, {lpa: [130, 320]}]
+  fatty_liver:      [0.08, {alt: [50, 115], ggt: [60, 130], tg: [1.8, 3.0]}]
+  ckd:              [0.03, {creatinine: [125, 170]}]
+  athlete:          [0.06, {ck: [450, 3200]}]
+  subclinical_hypo: [0.06, {tsh: [4.5, 9.5]}]
+  thyroid_overt:    [0.015, {tsh: [12, 30], ft4: [8, 11]}]
+  iron_deficiency:  [0.10, {ferritin: [5, 24]}]
+  iron_depleting:   [0.05, {}]
+  anaemia:          [0.03, {hemoglobin: [95, 115]}]
+  iron_overload:    [0.015, {ferritin: [600, 1300], tsat: [50, 78]}]
+  vitd_low:         [0.35, {vitd: [18, 48]}]
+  b12_low:          [0.05, {b12: [110, 195]}]
+  homocysteine:     [0.04, {homocysteine: [16, 26]}]
+  inflammation:     [0.10, {hscrp: [3.5, 9.5]}]
+  gout_risk:        [0.06, {uric_acid: [430, 540]}]
+critical:                          # one same-day value, prevalence per person
+  rate: 0.03
+  kinds: {potassium: [6.2, 6.9], sodium: [118, 124], hemoglobin: [52, 68], glucose: [2.0, 2.6], tg: [12, 19], platelets: [20, 45], alt: [500, 950], ck: [12000, 30000]}

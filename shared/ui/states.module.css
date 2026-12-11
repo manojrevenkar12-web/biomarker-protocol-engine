@@ -1,0 +1,11 @@
+.loading { display: grid; gap: var(--sp-3); padding: var(--sp-5) 0; }
+.bar { display: block; height: 14px; border-radius: var(--r-sm); background: linear-gradient(90deg, var(--c-line), var(--c-paper), var(--c-line));
+  background-size: 200% 100%; animation: shimmer 1.4s linear infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
+.error, .empty { padding: var(--sp-5); border: 1px solid var(--c-line); border-radius: var(--r-md); background: var(--c-paper); max-width: var(--t-measure); }
+.error { border-left: 3px solid var(--c-urgent); }
+.title { margin: 0; font-weight: 600; }
+.detail { margin: var(--sp-2) 0 0; color: var(--c-inkSoft); }
+.button { margin-top: var(--sp-4); font: inherit; font-weight: 600; padding: var(--sp-2) var(--sp-4); border-radius: var(--r-sm);
+  border: 1px solid var(--c-lead); background: var(--c-lead); color: var(--c-paper); cursor: pointer; }

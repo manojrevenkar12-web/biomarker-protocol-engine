@@ -1,0 +1,40 @@
+# The biomarker catalogue: one canonical unit per biomarker, every unit labs actually report it in, the lab names
+# it goes by, physiologically plausible bounds, the reference range, the preventive "optimal" range and the values
+# that need a physician the same day. Values are typical adult figures from general clinical practice, simplified
+# for a simulation. They are not clinical guidance.
+#
+# conversions: value_in_canonical = value_in_unit * factor (or a named formula)
+biomarkers:
+  glucose:      {name: Fasting glucose, loinc: 1558-6, unit: mmol/L, conversions: {mg/dL: 0.0555, g/L: 5.551}, aliases: [glucose, glycemie a jeun, glucosa basal, fasting glucose, glu, glukose, blutzucker nuchtern], plausible: [1.0, 50], ref: [3.9, 5.5], optimal: [4.0, 5.3], critical: [2.8, 25.0]}
+  hba1c:        {name: HbA1c, loinc: 4548-6, unit: "%", conversions: {mmol/mol: formula_ifcc}, aliases: [hba1c, hemoglobine glyquee, hemoglobina glicosilada, glycated haemoglobin, hba1c (glykiert)], plausible: [3.0, 20], ref: [4.0, 5.6], optimal: [4.0, 5.4], critical: [null, 15.0]}
+  insulin:      {name: Fasting insulin, loinc: 20448-7, unit: µIU/mL, conversions: {pmol/L: 0.1667}, aliases: [insulin, insuline, insulina, insulin nuchtern], plausible: [0.5, 500], ref: [2.6, 24.9], optimal: [2.0, 10.0], critical: [null, null]}
+  chol_total:   {name: Total cholesterol, loinc: 2093-3, unit: mmol/L, conversions: {mg/dL: 0.02586, g/L: 2.586}, aliases: [cholesterol total, cholesterol, colesterol total, cholesterin gesamt, gesamtcholesterin], plausible: [1.0, 25], ref: [3.0, 5.2], optimal: [3.0, 5.0], critical: [null, null]}
+  ldl:          {name: LDL cholesterol, loinc: 13457-7, unit: mmol/L, conversions: {mg/dL: 0.02586, g/L: 2.586}, aliases: [ldl, ldl cholesterol, ldl-c, colesterol ldl, cholesterol ldl, ldl-cholesterin], plausible: [0.2, 20], ref: [0.5, 3.4], optimal: [0.5, 2.6], critical: [null, null]}
+  hdl:          {name: HDL cholesterol, loinc: 2085-9, unit: mmol/L, conversions: {mg/dL: 0.02586, g/L: 2.586}, aliases: [hdl, hdl cholesterol, colesterol hdl, cholesterol hdl, hdl-cholesterin], plausible: [0.2, 5], ref: [1.0, 3.0], optimal: [1.3, 3.0], critical: [null, null]}
+  tg:           {name: Triglycerides, loinc: 2571-8, unit: mmol/L, conversions: {mg/dL: 0.01129, g/L: 1.129}, aliases: [triglycerides, triglycerides, trigliceridos, tg, triglyceride], plausible: [0.1, 60], ref: [0.3, 1.7], optimal: [0.3, 1.1], critical: [null, 11.3]}
+  apob:         {name: Apolipoprotein B, loinc: 1884-6, unit: g/L, conversions: {mg/dL: 0.01}, aliases: [apob, apolipoprotein b, apolipoproteine b, apolipoproteina b, apolipoprotein b (de)], plausible: [0.1, 4], ref: [0.5, 1.2], optimal: [0.4, 0.9], critical: [null, null]}
+  lpa:          {name: Lipoprotein(a), loinc: 10835-7, unit: nmol/L, conversions: {mg/dL: 2.15}, aliases: [lp(a), lipoprotein a, lipoproteine a, lipoproteine (a), lipoproteina a, lipoprotein (a)], plausible: [0, 1000], ref: [0, 75], optimal: [0, 75], critical: [null, null]}
+  alt:          {name: ALT, loinc: 1742-6, unit: U/L, conversions: {µkat/L: 60.0}, aliases: [alt, alat, sgpt, alanine aminotransferase, gpt, alat (gpt)], plausible: [1, 10000], ref: [7, 45], optimal: [7, 30], critical: [null, 450]}
+  ast:          {name: AST, loinc: 1920-8, unit: U/L, conversions: {µkat/L: 60.0}, aliases: [ast, asat, sgot, aspartate aminotransferase, got, asat (got)], plausible: [1, 10000], ref: [8, 40], optimal: [8, 30], critical: [null, 400]}
+  ggt:          {name: GGT, loinc: 2324-0, unit: U/L, conversions: {µkat/L: 60.0}, aliases: [ggt, gamma gt, gamma-glutamyl transferase, gamma-gt], plausible: [1, 5000], ref: [5, 55], optimal: [5, 35], critical: [null, null]}
+  creatinine:   {name: Creatinine, loinc: 2160-0, unit: µmol/L, conversions: {mg/dL: 88.4}, aliases: [creatinine, creatinine serique, creatinina, kreatinin], plausible: [10, 3000], ref: [60, 110], optimal: [60, 105], critical: [null, 500]}
+  ck:           {name: Creatine kinase, loinc: 2157-6, unit: U/L, conversions: {µkat/L: 60.0}, aliases: [ck, cpk, creatine kinase, creatine phosphokinase, ck gesamt], plausible: [5, 200000], ref: [30, 200], optimal: [30, 200], critical: [null, 10000]}
+  potassium:    {name: Potassium, loinc: 2823-3, unit: mmol/L, conversions: {mEq/L: 1.0}, aliases: [potassium, kaliemie, potasio, k, kalium], plausible: [1.5, 10], ref: [3.5, 5.1], optimal: [3.8, 5.0], critical: [2.8, 6.0]}
+  sodium:       {name: Sodium, loinc: 2951-2, unit: mmol/L, conversions: {mEq/L: 1.0}, aliases: [sodium, natremie, sodio, na, natrium], plausible: [100, 180], ref: [135, 145], optimal: [137, 143], critical: [125, 155]}
+  tsh:          {name: TSH, loinc: 3016-3, unit: mIU/L, conversions: {µIU/mL: 1.0}, aliases: [tsh, thyreostimuline, tirotropina, tsh basal], plausible: [0.001, 200], ref: [0.4, 4.0], optimal: [0.5, 2.5], critical: [null, null]}
+  ft4:          {name: Free T4, loinc: 3024-7, unit: pmol/L, conversions: {ng/dL: 12.87}, aliases: [ft4, free t4, t4 libre, tiroxina libre, freies t4], plausible: [1, 150], ref: [12, 22], optimal: [13, 20], critical: [null, null]}
+  ferritin:     {name: Ferritin, loinc: 2276-4, unit: µg/L, conversions: {ng/mL: 1.0}, aliases: [ferritin, ferritine, ferritina, ferritin (de)], plausible: [1, 50000], ref: [30, 300], optimal: [50, 200], critical: [null, null]}
+  tsat:         {name: Transferrin saturation, loinc: 2502-3, unit: "%", conversions: {}, aliases: [transferrin saturation, coefficient de saturation, indice de saturacion de transferrina, tsat, transferrinsattigung], plausible: [1, 100], ref: [20, 45], optimal: [25, 40], critical: [null, null]}
+  hemoglobin:   {name: Haemoglobin, loinc: 718-7, unit: g/L, conversions: {g/dL: 10.0}, aliases: [hemoglobin, haemoglobin, hemoglobine, hemoglobina, hb, hamoglobin], plausible: [30, 250], ref: [120, 170], optimal: [130, 160], critical: [70, 200]}
+  platelets:    {name: Platelets, loinc: 777-3, unit: 10^9/L, conversions: {G/L: 1.0, /mm3: 0.001}, aliases: [platelets, plaquettes, plaquetas, plt, thrombozyten], plausible: [5, 2000], ref: [150, 400], optimal: [150, 400], critical: [50, 1000]}
+  wbc:          {name: White cells, loinc: 6690-2, unit: 10^9/L, conversions: {G/L: 1.0, /mm3: 0.001}, aliases: [wbc, leucocytes, leucocitos, white blood cells, leukozyten], plausible: [0.2, 200], ref: [4.0, 11.0], optimal: [4.0, 9.0], critical: [2.0, 30.0]}
+  vitd:         {name: 25-OH vitamin D, loinc: 1989-3, unit: nmol/L, conversions: {ng/mL: 2.496, µg/L: 2.496}, aliases: [vitamin d, 25-oh vitamin d, vitamine d, vitamina d, 25-hydroxyvitamine d, 25-oh-vitamin d3], plausible: [2, 500], ref: [50, 125], optimal: [75, 125], critical: [null, 375]}
+  b12:          {name: Vitamin B12, loinc: 2132-9, unit: pmol/L, conversions: {pg/mL: 0.738, ng/L: 0.738}, aliases: [vitamin b12, b12, vitamine b12, vitamina b12, cobalamin, vitamin b12 (de)], plausible: [20, 5000], ref: [150, 650], optimal: [300, 650], critical: [null, null]}
+  hscrp:        {name: hs-CRP, loinc: 30522-7, unit: mg/L, conversions: {mg/dL: 10.0}, aliases: [hs-crp, crp ultrasensible, crp, proteina c reactiva, crp hochsensitiv], plausible: [0.05, 500], ref: [0.0, 3.0], optimal: [0.0, 1.0], critical: [null, null]}
+  uric_acid:    {name: Uric acid, loinc: 3084-1, unit: µmol/L, conversions: {mg/dL: 59.48, mg/L: 5.948}, aliases: [uric acid, acide urique, acido urico], plausible: [30, 1500], ref: [150, 420], optimal: [150, 360], critical: [null, null]}
+  homocysteine: {name: Homocysteine, loinc: 13965-9, unit: µmol/L, conversions: {}, aliases: [homocysteine, homocysteine, homocisteina, homocystein], plausible: [1, 200], ref: [5, 15], optimal: [5, 10], critical: [null, null]}
+sex_ranges:            # where the reference range differs by sex: [female, male]
+  hemoglobin: [[120, 155], [130, 170]]
+  hdl: [[1.2, 3.0], [1.0, 3.0]]
+  creatinine: [[45, 90], [60, 110]]
+  ferritin: [[15, 200], [30, 300]]

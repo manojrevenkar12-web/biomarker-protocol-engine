@@ -1,0 +1,39 @@
+.layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: var(--sp-5); align-items: start; }
+.rail ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; position: sticky; top: var(--sp-4); }
+.railItem { width: 100%; text-align: left; font: inherit; border: 0; background: none; padding: var(--sp-2) var(--sp-3); border-radius: var(--r-sm); cursor: pointer; display: grid; gap: 2px; color: var(--c-ink); }
+.railItem:hover { background: var(--c-paper); }
+.railItem[aria-current="true"] { background: var(--c-paper); box-shadow: inset 3px 0 0 var(--c-lead); }
+.railItem:focus-visible { outline: 2px solid var(--c-lead); outline-offset: 1px; }
+.railKind { font-weight: 600; font-size: var(--t-small); }
+.railMeta { display: flex; align-items: center; gap: var(--sp-2); font-size: var(--t-small); color: var(--c-inkSoft); }
+.case { background: var(--c-paper); border: 1px solid var(--c-line); border-radius: var(--r-md); padding: var(--sp-5) var(--sp-6); }
+.caseHead { display: flex; justify-content: space-between; gap: var(--sp-4); flex-wrap: wrap; align-items: flex-start; }
+.h2 { font-size: var(--t-h2); margin: 0; font-weight: 700; letter-spacing: -0.01em; }
+.h3 { font-size: var(--t-body); margin: var(--sp-5) 0 var(--sp-2); font-weight: 700; display: flex; align-items: baseline; gap: var(--sp-3); flex-wrap: wrap; }
+.muted { color: var(--c-inkSoft); margin: var(--sp-1) 0 0; font-size: var(--t-small); }
+.verdict { display: grid; justify-items: end; gap: var(--sp-1); }
+.banner { margin-top: var(--sp-4); padding: var(--sp-3) var(--sp-4); border-radius: var(--r-sm); background: var(--c-urgentSoft); color: var(--c-urgent); border-left: 4px solid var(--c-urgent); }
+.review { margin-top: var(--sp-4); padding: var(--sp-1) var(--sp-4) var(--sp-3); border-radius: var(--r-sm); background: var(--c-physicianSoft); }
+.review .h3 { margin-top: var(--sp-2); color: var(--c-physician); }
+.review ul { margin: 0; padding-left: var(--sp-5); font-size: var(--t-small); }
+.columns { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: var(--sp-6); }
+.strips { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--sp-3); }
+.legend { font-weight: 400; font-size: var(--t-small); color: var(--c-inkSoft); display: inline-flex; align-items: center; gap: var(--sp-1); }
+.legend i { display: inline-block; width: 12px; height: 10px; border-radius: 3px; margin-left: var(--sp-2); }
+.kRef { background: var(--c-refBand); }
+.kOpt { background: var(--c-optBand); }
+.kDot { background: var(--c-ink); border-radius: 50% !important; width: 9px !important; height: 9px !important; }
+.kRing { border: 1.5px solid var(--c-inkSoft); border-radius: 50% !important; width: 8px !important; height: 8px !important; }
+.side { min-width: 0; }
+.claims { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-3); }
+.claim { border-left: 2px solid var(--c-line); padding-left: var(--sp-3); }
+.claimText { margin: 0; }
+.cite { font: inherit; font-size: var(--t-small); color: var(--c-lead); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; text-align: left; }
+.cite:focus-visible { outline: 2px solid var(--c-lead); outline-offset: 2px; }
+.noCite { font-size: var(--t-small); color: var(--c-physician); }
+.passage { margin: var(--sp-2) 0 0; padding: var(--sp-2) var(--sp-3); background: var(--c-leadSoft); border-radius: var(--r-sm); font-size: var(--t-small); line-height: 1.5; overflow: hidden; }
+.docId { font-weight: 700; color: var(--c-lead); }
+.trace { margin: 0; padding-left: var(--sp-5); font-size: var(--t-small); display: grid; gap: var(--sp-1); }
+.trace li::first-letter { text-transform: uppercase; }
+@media (max-width: 980px) { .layout, .columns { grid-template-columns: 1fr; } .rail ul { position: static; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); } }
+@media (max-width: 560px) { .strips { grid-template-columns: 1fr; } .case { padding: var(--sp-4); } }

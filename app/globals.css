@@ -1,0 +1,5 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--c-canvas); color: var(--c-ink); font-family: "Public Sans", system-ui, sans-serif; font-size: var(--t-body); line-height: 1.5; }
+main { max-width: 1240px; margin: 0 auto; padding: var(--sp-5) var(--sp-5) var(--sp-7); }
+button { color: inherit; }

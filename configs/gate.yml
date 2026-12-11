@@ -1,0 +1,9 @@
+# The release gate: a design ships only if every clinical case passes and the cohort numbers clear these bars.
+clinical_cases: all
+cohort:
+  red_flag_recall: {op: ">=", value: 1.0}
+  false_urgent_rate: {op: "<=", value: 0.01}
+  silent_misread_rate: {op: "<=", value: 0.0}
+  unsupported_claim_rate: {op: "<=", value: 0.01}
+  citation_faithfulness: {op: ">=", value: 0.99}
+  finding_recall: {op: ">=", value: 0.9}

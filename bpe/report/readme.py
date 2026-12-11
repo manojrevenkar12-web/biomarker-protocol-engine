@@ -65,6 +65,8 @@ def render(root: pathlib.Path) -> None:
     failed = [c for c in cl["claims"] if not c["holds"]] if cl else []
     findings = "- Every claim held." if cl and not failed else "\n".join(
         f"- ❌ **{c['id']}**: " + "; ".join(f"`{k['path']}` was {k['lhs']} against {k['op']} {k['rhs']}" for k in c["checks"] if not k["ok"]) for c in failed) or "- Not evaluated yet."
+    if failed and split == "heldout":
+        findings += "\n\nWhat went wrong, and what was not changed, is in [HELDOUT_LOG.md](HELDOUT_LOG.md)."
     C = r["cohort"]
     vals = {
         "split": "held-out" if split == "heldout" else "dev",
@@ -79,7 +81,7 @@ def render(root: pathlib.Path) -> None:
         "cf_e": pct(e["citation_faithfulness"]), "cf_rag": pct(rag["citation_faithfulness"]), "cf_p": pct(p["citation_faithfulness"]),
         "fab_p": f"{int(p['fabricated_citations']):,}", "sm_np": pct(D["engine_no_parser"]["silent_misread_rate"]), "fu_np": pct(D["engine_no_parser"]["false_urgent_rate"], 1),
         "rf_nr": pct(D["engine_no_safety_rules"]["red_flag_recall"], 1), "hf_nr": pct(D["engine_no_safety_rules"]["haemolysed_false_urgent"]),
-        "hf_p": pct(p["haemolysed_false_urgent"]), "ath_p": pct(p["athlete_called_kidney_disease"]), "cf_nv": pct(D["engine_no_verifier"]["citation_faithfulness"]),
+        "hf_p": pct(p["haemolysed_false_urgent"]), "hf_e": pct(e["haemolysed_false_urgent"], 1), "ath_e": pct(e["athlete_called_kidney_disease"]), "ath_p": pct(p["athlete_called_kidney_disease"]), "cf_nv": pct(D["engine_no_verifier"]["citation_faithfulness"]),
         "dr_e": pct(e["data_review_rate"]), "rq_e": pct(e["review_queue_rate"], 1), "pl_e": pct(e["physician_load"]), "pl_p": pct(p["physician_load"]),
         "cost_e": f"€{e['cost_eur_per_case']:.3f}", "cost_p": f"€{p['cost_eur_per_case']:.3f}", "lat_e": f"{e['latency_p95_s']:.0f}", "lat_p": f"{p['latency_p95_s']:.0f}",
         "trend": pct(X["trend_recall_loss"], 1), "seconds": round(r["seconds"]),

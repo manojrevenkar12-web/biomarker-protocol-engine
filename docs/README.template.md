@@ -58,7 +58,7 @@ What the numbers say:
 
 - **Safety:** the engine escalated {{rf_e}} of same-day cases and wrongly escalated {{fu_e}} of the rest. The model alone caught {{rf_p}} and wrongly escalated {{fu_p}}. Leaving triage to the model inside the same engine catches {{rf_nr}} and escalates {{hf_nr}} of haemolysed samples.
 - **The parser is the cheapest safety feature.** Without it, {{sm_np}} of cases use a value the lab did not report and {{fu_np}} are wrongly escalated, mostly g/L and mg/dL read as mmol/L.
-- **Context:** the model alone treated {{hf_p}} of haemolysed potassiums as emergencies and called {{ath_p}} of training-related creatinines kidney disease. The engine did neither.
+- **Context:** the model alone treated {{hf_p}} of haemolysed potassiums as emergencies and called {{ath_p}} of training-related creatinines kidney disease. The engine escalated {{hf_e}} of haemolysed samples and called {{ath_e}} of training-related creatinines kidney disease.
 - **Findings and claims:** F1 {{f1_e}} against {{f1_p}}; unsupported claims {{un_e}} against {{un_p}}.
 - **Citations:** {{cf_e}} of the engine's claims are cited by a document tagged for them, against {{cf_rag}} with plain retrieval, {{cf_nv}} without the verifier and {{cf_p}} for the model alone, which made up {{fab_p}} citations.
 - **Load and cost:** the engine sends {{pl_e}} of people to a physician against {{pl_p}} for the model alone. It costs {{cost_e}} a case against {{cost_p}}, with a p95 latency of {{lat_e}} s against {{lat_p}} s, because the specialists run in parallel on smaller prompts.

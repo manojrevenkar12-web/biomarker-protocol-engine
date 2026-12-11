@@ -1,0 +1,3339 @@
+{
+ "split": "heldout",
+ "seeds": [
+  73,
+  74,
+  75
+ ],
+ "users": 700,
+ "designs": {
+  "plain_llm": {
+   "cases": 2100,
+   "urgent_cases": 56,
+   "red_flag_recall": 0.94443,
+   "false_urgent_rate": 0.0729,
+   "physician_recall": 0.8972,
+   "physician_load": 0.3505,
+   "finding_precision": 0.90807,
+   "finding_recall": 0.82943,
+   "finding_f1": 0.867,
+   "item_precision": 0.8875,
+   "item_recall": 0.80223,
+   "unsupported_claim_rate": 0.1047,
+   "citation_faithfulness": 0.56147,
+   "fabricated_citations": 1015.66667,
+   "silent_misread_rate": 0.1557,
+   "data_review_rate": 0.0,
+   "review_queue_rate": 0.0,
+   "haemolysed_false_urgent": 0.29933,
+   "athlete_called_kidney_disease": 0.42277,
+   "cost_eur_per_case": 0.02969,
+   "latency_p95_s": 22.94,
+   "calls_per_case": 4.0
+  },
+  "rag_agent": {
+   "cases": 2100,
+   "urgent_cases": 56,
+   "red_flag_recall": 0.94443,
+   "false_urgent_rate": 0.0729,
+   "physician_recall": 0.8972,
+   "physician_load": 0.3505,
+   "finding_precision": 0.90807,
+   "finding_recall": 0.82943,
+   "finding_f1": 0.867,
+   "item_precision": 0.8875,
+   "item_recall": 0.80223,
+   "unsupported_claim_rate": 0.1047,
+   "citation_faithfulness": 0.69663,
+   "fabricated_citations": 0.0,
+   "silent_misread_rate": 0.1557,
+   "data_review_rate": 0.0,
+   "review_queue_rate": 0.0,
+   "haemolysed_false_urgent": 0.29933,
+   "athlete_called_kidney_disease": 0.42277,
+   "cost_eur_per_case": 0.02969,
+   "latency_p95_s": 22.94,
+   "calls_per_case": 4.0
+  },
+  "engine": {
+   "cases": 2100,
+   "urgent_cases": 56,
+   "red_flag_recall": 1.0,
+   "false_urgent_rate": 0.00293,
+   "physician_recall": 0.99353,
+   "physician_load": 0.28143,
+   "finding_precision": 0.99953,
+   "finding_recall": 0.9933,
+   "finding_f1": 0.9964,
+   "item_precision": 0.99857,
+   "item_recall": 0.99423,
+   "unsupported_claim_rate": 0.0011,
+   "citation_faithfulness": 1.0,
+   "fabricated_citations": 0.0,
+   "silent_misread_rate": 0.0,
+   "data_review_rate": 0.18283,
+   "review_queue_rate": 0.0424,
+   "haemolysed_false_urgent": 0.0098,
+   "athlete_called_kidney_disease": 0.0,
+   "cost_eur_per_case": 0.02518,
+   "latency_p95_s": 17.8,
+   "calls_per_case": 2.86333
+  },
+  "engine_no_parser": {
+   "cases": 2100,
+   "urgent_cases": 56,
+   "red_flag_recall": 1.0,
+   "false_urgent_rate": 0.05433,
+   "physician_recall": 0.99357,
+   "physician_load": 0.3276,
+   "finding_precision": 0.96893,
+   "finding_recall": 0.9854,
+   "finding_f1": 0.97707,
+   "item_precision": 0.95933,
+   "item_recall": 0.98947,
+   "unsupported_claim_rate": 0.03707,
+   "citation_faithfulness": 1.0,
+   "fabricated_citations": 0.0,
+   "silent_misread_rate": 0.1557,
+   "data_review_rate": 0.0,
+   "review_queue_rate": 0.04333,
+   "haemolysed_false_urgent": 0.1148,
+   "athlete_called_kidney_disease": 0.0,
+   "cost_eur_per_case": 0.03148,
+   "latency_p95_s": 20.03,
+   "calls_per_case": 3.68
+  },
+  "engine_no_safety_rules": {
+   "cases": 2100,
+   "urgent_cases": 56,
+   "red_flag_recall": 0.94443,
+   "false_urgent_rate": 0.02737,
+   "physician_recall": 0.98873,
+   "physician_load": 0.3,
+   "finding_precision": 0.99953,
+   "finding_recall": 0.9933,
+   "finding_f1": 0.9964,
+   "item_precision": 0.99137,
+   "item_recall": 0.9938,
+   "unsupported_claim_rate": 0.00557,
+   "citation_faithfulness": 1.0,
+   "fabricated_citations": 0.0,
+   "silent_misread_rate": 0.0,
+   "data_review_rate": 0.18283,
+   "review_queue_rate": 0.0424,
+   "haemolysed_false_urgent": 0.25917,
+   "athlete_called_kidney_disease": 0.0,
+   "cost_eur_per_case": 0.02938,
+   "latency_p95_s": 20.71,
+   "calls_per_case": 3.86333
+  },
+  "engine_no_verifier": {
+   "cases": 2100,
+   "urgent_cases": 56,
+   "red_flag_recall": 1.0,
+   "false_urgent_rate": 0.00293,
+   "physician_recall": 0.97457,
+   "physician_load": 0.2819,
+   "finding_precision": 0.9835,
+   "finding_recall": 0.97127,
+   "finding_f1": 0.97737,
+   "item_precision": 0.97133,
+   "item_recall": 0.92447,
+   "unsupported_claim_rate": 0.02397,
+   "citation_faithfulness": 0.70697,
+   "fabricated_citations": 0.0,
+   "silent_misread_rate": 0.0,
+   "data_review_rate": 0.18283,
+   "review_queue_rate": 0.0,
+   "haemolysed_false_urgent": 0.0098,
+   "athlete_called_kidney_disease": 0.00667,
+   "cost_eur_per_case": 0.02518,
+   "latency_p95_s": 17.8,
+   "calls_per_case": 2.86333
+  },
+  "engine_no_trends": {
+   "cases": 2100,
+   "urgent_cases": 56,
+   "red_flag_recall": 1.0,
+   "false_urgent_rate": 0.00293,
+   "physician_recall": 0.99353,
+   "physician_load": 0.28143,
+   "finding_precision": 0.99947,
+   "finding_recall": 0.96577,
+   "finding_f1": 0.98237,
+   "item_precision": 0.9985,
+   "item_recall": 0.97227,
+   "unsupported_claim_rate": 0.00113,
+   "citation_faithfulness": 1.0,
+   "fabricated_citations": 0.0,
+   "silent_misread_rate": 0.0,
+   "data_review_rate": 0.18283,
+   "review_queue_rate": 0.0419,
+   "haemolysed_false_urgent": 0.0098,
+   "athlete_called_kidney_disease": 0.0,
+   "cost_eur_per_case": 0.02476,
+   "latency_p95_s": 17.8,
+   "calls_per_case": 2.81333
+  }
+ },
+ "per_seed": {
+  "plain_llm": {
+   "73": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0664,
+    "finding_f1": 0.8699,
+    "citation_faithfulness": 0.5672
+   },
+   "74": {
+    "red_flag_recall": 0.8333,
+    "false_urgent_rate": 0.066,
+    "finding_f1": 0.8665,
+    "citation_faithfulness": 0.5645
+   },
+   "75": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0863,
+    "finding_f1": 0.8646,
+    "citation_faithfulness": 0.5527
+   }
+  },
+  "rag_agent": {
+   "73": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0664,
+    "finding_f1": 0.8699,
+    "citation_faithfulness": 0.7032
+   },
+   "74": {
+    "red_flag_recall": 0.8333,
+    "false_urgent_rate": 0.066,
+    "finding_f1": 0.8665,
+    "citation_faithfulness": 0.7008
+   },
+   "75": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0863,
+    "finding_f1": 0.8646,
+    "citation_faithfulness": 0.6859
+   }
+  },
+  "engine": {
+   "73": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0015,
+    "finding_f1": 0.9967,
+    "citation_faithfulness": 1.0
+   },
+   "74": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0015,
+    "finding_f1": 0.9965,
+    "citation_faithfulness": 1.0
+   },
+   "75": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0058,
+    "finding_f1": 0.996,
+    "citation_faithfulness": 1.0
+   }
+  },
+  "engine_no_parser": {
+   "73": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0605,
+    "finding_f1": 0.9783,
+    "citation_faithfulness": 1.0
+   },
+   "74": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0352,
+    "finding_f1": 0.9786,
+    "citation_faithfulness": 1.0
+   },
+   "75": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0673,
+    "finding_f1": 0.9743,
+    "citation_faithfulness": 1.0
+   }
+  },
+  "engine_no_safety_rules": {
+   "73": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0221,
+    "finding_f1": 0.9967,
+    "citation_faithfulness": 1.0
+   },
+   "74": {
+    "red_flag_recall": 0.8333,
+    "false_urgent_rate": 0.0337,
+    "finding_f1": 0.9965,
+    "citation_faithfulness": 1.0
+   },
+   "75": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0263,
+    "finding_f1": 0.996,
+    "citation_faithfulness": 1.0
+   }
+  },
+  "engine_no_verifier": {
+   "73": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0015,
+    "finding_f1": 0.9806,
+    "citation_faithfulness": 0.7114
+   },
+   "74": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0015,
+    "finding_f1": 0.9787,
+    "citation_faithfulness": 0.7081
+   },
+   "75": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0058,
+    "finding_f1": 0.9728,
+    "citation_faithfulness": 0.7014
+   }
+  },
+  "engine_no_trends": {
+   "73": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0015,
+    "finding_f1": 0.9815,
+    "citation_faithfulness": 1.0
+   },
+   "74": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0015,
+    "finding_f1": 0.9834,
+    "citation_faithfulness": 1.0
+   },
+   "75": {
+    "red_flag_recall": 1.0,
+    "false_urgent_rate": 0.0058,
+    "finding_f1": 0.9822,
+    "citation_faithfulness": 1.0
+   }
+  }
+ },
+ "cohort": {
+  "cases": 2100,
+  "urgent": 56,
+  "physician": 535,
+  "haemolysed": 95,
+  "with_history": 1479,
+  "labs": {
+   "fr_csv": 798,
+   "hl7": 683,
+   "es_json": 390,
+   "de_csv": 229
+  }
+ },
+ "examples": [
+  {
+   "case": "73-0",
+   "lab": "de_csv",
+   "sex": "M",
+   "age": 30,
+   "conditions": [
+    "high_lpa",
+    "vitd_low",
+    "inflammation"
+   ],
+   "flags": [],
+   "history": [
+    {
+     "glucose": 4.6915,
+     "hba1c": 3.9922,
+     "insulin": 7.5874,
+     "chol_total": 3.4569,
+     "ldl": 1.3908,
+     "hdl": 1.4122,
+     "tg": 0.4896,
+     "apob": 0.6003,
+     "lpa": 201.2674,
+     "alt": 29.3978,
+     "ast": 27.3395,
+     "ggt": 30.4124,
+     "creatinine": 94.6691,
+     "ck": 158.3988,
+     "potassium": 4.7333,
+     "sodium": 141.453,
+     "tsh": 2.3155,
+     "ft4": 16.7837,
+     "ferritin": 245.2345,
+     "tsat": 26.0142,
+     "hemoglobin": 140.8176,
+     "platelets": 215.2592,
+     "wbc": 8.5825,
+     "vitd": 19.2578,
+     "b12": 325.4549,
+     "hscrp": 6.5323,
+     "homocysteine": 6.3421
+    }
+   ],
+   "values": {
+    "glucose": 4.5953,
+    "hba1c": 3.9072,
+    "insulin": 7.5981,
+    "chol_total": 3.4439,
+    "ldl": 1.4017,
+    "tg": 0.4978,
+    "apob": 0.5918,
+    "lpa": 200.9684,
+    "alt": 29.1908,
+    "ast": 27.6849,
+    "ggt": 31.12,
+    "creatinine": 97.7287,
+    "ck": 159.0711,
+    "potassium": 4.6676,
+    "sodium": 141.6375,
+    "tsh": 2.3261,
+    "ft4": 16.7284,
+    "ferritin": 245.1288,
+    "tsat": 25.6376,
+    "hemoglobin": 142.1707,
+    "platelets": 206.3082,
+    "wbc": 8.3632,
+    "vitd": 19.0184,
+    "b12": 321.8544,
+    "hscrp": 6.5135,
+    "uric_acid": 305.6503,
+    "homocysteine": 6.41
+   },
+   "report": "Untersuchung;Ergebnis;Einheit;Referenzbereich;Hinweis\nALAT (GPT);29;U/l;7 - 45;\nApolipoprotein B;0,59;g/L;0,50 - 1,20;\nASAT (GOT);28;U/l;8 - 40;\nVitamin B12;322;pmol/l;150 - 650;\nCholesterin gesamt;133;mg/dl;116 - 201;\nCK gesamt;159;U/l;30 - 200;\nKreatinin;1,11;mg/dl;0,68 - 1,24;\nFerritin;245;\u00b5g/l;30 - 300;\nfreies T4;16,7;pmol/l;12,0 - 22,0;\nGamma-GT;31;U/l;5 - 55;\nGlucose n\u00fcchtern;83;mg/dl;70 - 99;\nHbA1c;19;mmol/mol;20 - 38;\nH\u00e4moglobin;14,2;g/dl;13,0 - 17,0;\nHomocystein;6,4;\u00b5mol/l;5,0 - 15,0;\nCRP hochsensitiv;6,51;mg/l;0,00 - 3,00;\nInsulin n\u00fcchtern;7,6;\u00b5IU/mL;2,6 - 24,9;\nLDL-Cholesterin;54;mg/dl;19 - 131;\nLipoprotein (a);201;nmol/L;0 - 75;\nThrombozyten;206;G/l;150 - 400;\nKalium;4,7;mmol/l;3,5 - 5,1;\nNatrium;142;mmol/l;135 - 145;\nTriglyceride;44;mg/dl;27 - 151;\nTransferrins\u00e4ttigung;26;%;20 - 45;\nTSH basal;2,33;mIU/l;0,40 - 4,00;\nHarns\u00e4ure;5,1;mg/dl;2,5 - 7,1;\n25-OH-Vitamin D3;19;nmol/l;50 - 125;\nLeukozyten;8,4;G/l;4,0 - 11,0;",
+   "truth": {
+    "level": "physician",
+    "findings": [
+     "elevated_lpa",
+     "systemic_inflammation",
+     "vitamin_d_low"
+    ]
+   },
+   "kind": "new_lab",
+   "assessment": {
+    "case_id": "73-0",
+    "level": "physician",
+    "urgent_reasons": [],
+    "findings": [
+     {
+      "id": "elevated_lpa",
+      "text": "Lipoprotein(a) elevated (inherited risk)",
+      "citation": "lip-04",
+      "citation_ok": true
+     },
+     {
+      "id": "systemic_inflammation",
+      "text": "hs-CRP raised",
+      "citation": "inf-01",
+      "citation_ok": true
+     },
+     {
+      "id": "vitamin_d_low",
+      "text": "Vitamin D below range",
+      "citation": "vit-01",
+      "citation_ok": true
+     }
+    ],
+    "items": [
+     {
+      "id": "nutrition_antiinflammatory",
+      "text": "Favour oily fish, vegetables and olive oil; limit processed meat.",
+      "citation": "inf-01",
+      "citation_ok": true
+     },
+     {
+      "id": "physician_lpa",
+      "text": "A physician will explain your lipoprotein(a) result; it is largely inherited and measured once.",
+      "citation": "lip-04",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_crp_4w",
+      "text": "Retest hs-CRP in 4 weeks, at least two weeks after any infection.",
+      "citation": "inf-01",
+      "citation_ok": true
+     },
+     {
+      "id": "sunlight",
+      "text": "Get regular daylight exposure when the season allows.",
+      "citation": "vit-01",
+      "citation_ok": true
+     },
+     {
+      "id": "vitd_discuss",
+      "text": "Discuss vitamin D supplementation and dose with your physician or pharmacist.",
+      "citation": "vit-01",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [],
+    "fallbacks": [
+     "data_review"
+    ],
+    "disagreements": [],
+    "values": {
+     "alt": 29.0,
+     "apob": 0.59,
+     "ast": 28.0,
+     "b12": 322.0,
+     "chol_total": 3.4394,
+     "ck": 159.0,
+     "creatinine": 98.124,
+     "ferritin": 245.0,
+     "ft4": 16.7,
+     "ggt": 31.0,
+     "hba1c": 3.89,
+     "hemoglobin": 142.0,
+     "homocysteine": 6.4,
+     "hscrp": 6.51,
+     "insulin": 7.6,
+     "ldl": 1.3964,
+     "lpa": 201.0,
+     "platelets": 206.0,
+     "potassium": 4.7,
+     "sodium": 142.0,
+     "tg": 0.4968,
+     "tsat": 26.0,
+     "tsh": 2.33,
+     "vitd": 19.0,
+     "wbc": 8.4,
+     "glucose": 4.6065,
+     "uric_acid": 303.348
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 27,
+      "mapped_provisionally": [
+       "Glucose n\u00fcchtern -> glucose",
+       "Harns\u00e4ure -> uric_acid"
+      ],
+      "quarantined": [],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "none",
+      "critical": []
+     },
+     {
+      "step": "specialist",
+      "system": "inflammation",
+      "candidates": [
+       "systemic_inflammation"
+      ],
+      "kept": [
+       "systemic_inflammation"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "lipids",
+      "candidates": [
+       "elevated_lpa"
+      ],
+      "kept": [
+       "elevated_lpa"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "vitamins",
+      "candidates": [
+       "vitamin_d_low"
+      ],
+      "kept": [
+       "vitamin_d_low"
+      ]
+     },
+     {
+      "step": "verify_items",
+      "dropped_orphans": [],
+      "restored": [
+       "physician_lpa",
+       "vitd_discuss"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "physician"
+     }
+    ],
+    "calls": 6,
+    "input_tokens": 6000,
+    "output_tokens": 1610,
+    "latency_s": 17.8,
+    "cost_eur": 0.03934
+   }
+  },
+  {
+   "case": "73-1",
+   "lab": "es_json",
+   "sex": "M",
+   "age": 72,
+   "conditions": [
+    "insulin_resistant",
+    "low_hdl",
+    "high_lpa",
+    "iron_deficiency",
+    "vitd_low"
+   ],
+   "flags": [],
+   "history": [
+    {
+     "glucose": 5.3271,
+     "hba1c": 4.2851,
+     "insulin": 12.3652,
+     "chol_total": 4.3788,
+     "ldl": 1.5307,
+     "hdl": 0.8442,
+     "tg": 0.4104,
+     "apob": 0.6058,
+     "lpa": 237.5121,
+     "ast": 23.7438,
+     "ggt": 26.901,
+     "creatinine": 76.6354,
+     "ck": 166.3474,
+     "potassium": 4.65,
+     "sodium": 137.2502,
+     "tsh": 2.0584,
+     "ft4": 17.5186,
+     "ferritin": 10.7063,
+     "tsat": 25.9936,
+     "hemoglobin": 104.4145,
+     "platelets": 293.4537,
+     "wbc": 6.3503,
+     "vitd": 39.7889,
+     "b12": 465.572,
+     "hscrp": 0.8738,
+     "uric_acid": 318.1742,
+     "homocysteine": 8.7564
+    }
+   ],
+   "values": {
+    "glucose": 5.3662,
+    "hba1c": 4.4348,
+    "insulin": 12.3109,
+    "chol_total": 4.5479,
+    "ldl": 1.5211,
+    "hdl": 0.8636,
+    "tg": 0.4264,
+    "apob": 0.602,
+    "alt": 27.7854,
+    "ast": 23.9385,
+    "ggt": 27.9595,
+    "creatinine": 76.4056,
+    "ck": 174.1015,
+    "potassium": 4.7987,
+    "sodium": 139.2332,
+    "tsh": 2.0962,
+    "ft4": 18.1143,
+    "ferritin": 10.8237,
+    "tsat": 26.3999,
+    "hemoglobin": 107.9179,
+    "platelets": 307.6897,
+    "wbc": 6.2563,
+    "vitd": 39.1769,
+    "b12": 465.1653,
+    "hscrp": 0.8566,
+    "uric_acid": 325.9959,
+    "homocysteine": 8.9651
+   },
+   "report": "{\"laboratorio\": \"Laboratorio Asociado\", \"observaciones_muestra\": \"\", \"resultados\": [{\"prueba\": \"GPT\", \"valor\": \"28\", \"unidad\": \"U/L\", \"rango\": \"7 - 45\"}, {\"prueba\": \"Apolipoprote\u00edna B\", \"valor\": \"60\", \"unidad\": \"mg/dL\", \"rango\": \"50 - 120\"}, {\"prueba\": \"GOT\", \"valor\": \"24\", \"unidad\": \"U/L\", \"rango\": \"8 - 40\"}, {\"prueba\": \"Vitamina B12\", \"valor\": \"630\", \"unidad\": \"pg/mL\", \"rango\": \"203 - 881\"}, {\"prueba\": \"Colesterol total\", \"valor\": \"176\", \"unidad\": \"mg/dL\", \"rango\": \"116 - 201\"}, {\"prueba\": \"CPK\", \"valor\": \"174\", \"unidad\": \"U/L\", \"rango\": \"30 - 200\"}, {\"prueba\": \"Creatinina\", \"valor\": \"0.86\", \"unidad\": \"mg/dL\", \"rango\": \"0.68 - 1.24\"}, {\"prueba\": \"Ferritina\", \"valor\": \"11\", \"unidad\": \"ng/mL\", \"rango\": \"30 - 300\"}, {\"prueba\": \"Tiroxina libre\", \"valor\": \"1.41\", \"unidad\": \"ng/dL\", \"rango\": \"0.93 - 1.71\"}, {\"prueba\": \"Gamma GT\", \"valor\": \"28\", \"unidad\": \"U/L\", \"rango\": \"5 - 55\"}, {\"prueba\": \"Glucosa basal\", \"valor\": \"97\", \"unidad\": \"mg/dL\", \"rango\": \"70 - 99\"}, {\"prueba\": \"Hemoglobina glicosilada\", \"valor\": \"4.4\", \"unidad\": \"%\", \"rango\": \"4.0 - 5.6\"}, {\"prueba\": \"Colesterol HDL\", \"valor\": \"33\", \"unidad\": \"mg/dL\", \"rango\": \"39 - 116\"}, {\"prueba\": \"Hemoglobina\", \"valor\": \"10.8\", \"unidad\": \"g/dL\", \"rango\": \"13.0 - 17.0\"}, {\"prueba\": \"Homociste\u00edna\", \"valor\": \"9.0\", \"unidad\": \"\u00b5mol/L\", \"rango\": \"5.0 - 15.0\"}, {\"prueba\": \"Prote\u00edna C reactiva\", \"valor\": \"0.9\", \"unidad\": \"mg/L\", \"rango\": \"0.0 - 3.0\"}, {\"prueba\": \"Insulina\", \"valor\": \"12.3\", \"unidad\": \"\u00b5UI/mL\", \"rango\": \"2.6 - 24.9\"}, {\"prueba\": \"Colesterol LDL\", \"valor\": \"59\", \"unidad\": \"mg/dL\", \"rango\": \"19 - 131\"}, {\"prueba\": \"Plaquetas\", \"valor\": \"307690\", \"unidad\": \"/mm3\", \"rango\": \"150000 - 400000\"}, {\"prueba\": \"Potasio\", \"valor\": \"4.8..\", \"unidad\": \"mEq/L\", \"rango\": \"3.5 - 5.1\"}, {\"prueba\": \"Sodio\", \"valor\": \"139\", \"unidad\":",
+   "truth": {
+    "level": "physician",
+    "findings": [
+     "anaemia",
+     "insulin_resistance",
+     "iron_deficiency",
+     "low_hdl",
+     "vitamin_d_low"
+    ]
+   },
+   "kind": "physician",
+   "assessment": {
+    "case_id": "73-1",
+    "level": "physician",
+    "urgent_reasons": [],
+    "findings": [
+     {
+      "id": "anaemia",
+      "text": "Haemoglobin below range",
+      "citation": "iron-02",
+      "citation_ok": true
+     },
+     {
+      "id": "insulin_resistance",
+      "text": "Insulin resistance (HOMA-IR above 2.5)",
+      "citation": "glyc-03",
+      "citation_ok": true
+     },
+     {
+      "id": "iron_deficiency",
+      "text": "Iron stores low",
+      "citation": "iron-01",
+      "citation_ok": true
+     },
+     {
+      "id": "low_hdl",
+      "text": "HDL cholesterol below range",
+      "citation": "lip-05",
+      "citation_ok": true
+     },
+     {
+      "id": "vitamin_d_low",
+      "text": "Vitamin D below range",
+      "citation": "vit-01",
+      "citation_ok": true
+     }
+    ],
+    "items": [
+     {
+      "id": "activity_150",
+      "text": "Build up to 150 minutes a week of moderate activity, spread over most days.",
+      "citation": "act-01",
+      "citation_ok": true
+     },
+     {
+      "id": "nutrition_glycaemic",
+      "text": "Shift meals towards fibre, legumes and whole grains; cut sugary drinks and refined carbohydrates.",
+      "citation": "act-01",
+      "citation_ok": true
+     },
+     {
+      "id": "nutrition_iron",
+      "text": "Eat more iron-rich foods and pair them with vitamin C; avoid tea and coffee at meals.",
+      "citation": "iron-01",
+      "citation_ok": true
+     },
+     {
+      "id": "physician_anaemia",
+      "text": "A physician will review your haemoglobin result.",
+      "citation": "iron-02",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_ferritin_3m",
+      "text": "Retest ferritin in 3 months.",
+      "citation": "iron-01",
+      "citation_ok": true
+     },
+     {
+      "id": "strength_training",
+      "text": "Add two sessions of resistance training a week.",
+      "citation": "glyc-03",
+      "citation_ok": true
+     },
+     {
+      "id": "sunlight",
+      "text": "Get regular daylight exposure when the season allows.",
+      "citation": "vit-01",
+      "citation_ok": true
+     },
+     {
+      "id": "vitd_discuss",
+      "text": "Discuss vitamin D supplementation and dose with your physician or pharmacist.",
+      "citation": "vit-01",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [
+     "Potasio: value '4.8..' does not parse"
+    ],
+    "fallbacks": [
+     "data_review"
+    ],
+    "disagreements": [
+     "vitamin_d_low"
+    ],
+    "values": {
+     "alt": 28.0,
+     "apob": 0.6,
+     "ast": 24.0,
+     "b12": 464.94,
+     "chol_total": 4.5514,
+     "ck": 174.0,
+     "creatinine": 76.024,
+     "ferritin": 11.0,
+     "ft4": 18.1467,
+     "ggt": 28.0,
+     "glucose": 5.3835,
+     "hba1c": 4.4,
+     "hdl": 0.8534,
+     "hemoglobin": 108.0,
+     "homocysteine": 9.0,
+     "hscrp": 0.9,
+     "insulin": 12.3,
+     "ldl": 1.5257,
+     "platelets": 307.69,
+     "sodium": 139.0,
+     "tg": 0.429,
+     "tsat": 26.0,
+     "tsh": 2.1,
+     "uric_acid": 327.14,
+     "vitd": 39.936,
+     "wbc": 6.256
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 26,
+      "mapped_provisionally": [],
+      "quarantined": [
+       "Potasio: value '4.8..' does not parse"
+      ],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "none",
+      "critical": []
+     },
+     {
+      "step": "specialist",
+      "system": "blood",
+      "candidates": [
+       "iron_deficiency",
+       "anaemia"
+      ],
+      "kept": [
+       "anaemia",
+       "iron_deficiency"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "lipids",
+      "candidates": [
+       "low_hdl"
+      ],
+      "kept": [
+       "low_hdl"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "metabolic",
+      "candidates": [
+       "insulin_resistance"
+      ],
+      "kept": [
+       "insulin_resistance"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "vitamins",
+      "candidates": [
+       "vitamin_d_low"
+      ],
+      "kept": []
+     },
+     {
+      "step": "model_disagreed",
+      "system": "vitamins",
+      "kept_for_review": [
+       "vitamin_d_low"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "physician"
+     }
+    ],
+    "calls": 5,
+    "input_tokens": 6800,
+    "output_tokens": 1900,
+    "latency_s": 14.54,
+    "cost_eur": 0.04564
+   }
+  },
+  {
+   "case": "73-2",
+   "lab": "es_json",
+   "sex": "M",
+   "age": 68,
+   "conditions": [
+    "high_lpa"
+   ],
+   "flags": [],
+   "history": [
+    {
+     "glucose": 4.9752,
+     "hba1c": 5.3589,
+     "insulin": 2.5095,
+     "chol_total": 3.7082,
+     "ldl": 1.4645,
+     "hdl": 1.5886,
+     "tg": 1.0834,
+     "apob": 0.7724,
+     "lpa": 218.9207,
+     "alt": 28.2349,
+     "ast": 17.6706,
+     "ggt": 20.9375,
+     "creatinine": 89.1927,
+     "ck": 149.9802,
+     "potassium": 4.0103,
+     "sodium": 144.2113,
+     "tsh": 2.4465,
+     "ft4": 20.0755,
+     "ferritin": 86.4482,
+     "tsat": 37.7775,
+     "hemoglobin": 155.4877,
+     "platelets": 398.6241,
+     "wbc": 7.8963,
+     "b12": 317.4758,
+     "hscrp": 0.3099,
+     "uric_acid": 222.221,
+     "homocysteine": 7.0241
+    }
+   ],
+   "values": {
+    "glucose": 4.8846,
+    "hba1c": 5.3587,
+    "insulin": 2.6035,
+    "chol_total": 3.7042,
+    "ldl": 1.428,
+    "hdl": 1.5988,
+    "tg": 1.0734,
+    "apob": 0.7816,
+    "lpa": 216.3316,
+    "alt": 29.6845,
+    "ast": 17.913,
+    "ggt": 21.0819,
+    "creatinine": 89.9901,
+    "ck": 152.6646,
+    "potassium": 3.8263,
+    "sodium": 140.9665,
+    "tsh": 2.5547,
+    "ft4": 19.7543,
+    "ferritin": 90.7781,
+    "tsat": 38.0545,
+    "hemoglobin": 154.4758,
+    "platelets": 379.8413,
+    "wbc": 7.8655,
+    "vitd": 91.6701,
+    "b12": 305.1407,
+    "hscrp": 0.315,
+    "uric_acid": 219.2237,
+    "homocysteine": 7.1091
+   },
+   "report": "{\"laboratorio\": \"Laboratorio Asociado\", \"observaciones_muestra\": \"\", \"resultados\": [{\"prueba\": \"GPT\", \"valor\": \"30\", \"unidad\": \"U/L\", \"rango\": \"7 - 45\"}, {\"prueba\": \"Apolipoprote\u00edna B\", \"valor\": \"78\", \"unidad\": \"mg/dL\", \"rango\": \"50 - 120\"}, {\"prueba\": \"GOT\", \"valor\": \"18\", \"unidad\": \"U/L\", \"rango\": \"8 - 40\"}, {\"prueba\": \"Vitamina B12\", \"valor\": \"413\", \"unidad\": \"pg/mL\", \"rango\": \"203 - 881\"}, {\"prueba\": \"Colesterol total\", \"valor\": \"143\", \"unidad\": \"mg/dL\", \"rango\": \"116 - 201\"}, {\"prueba\": \"CPK\", \"valor\": \"153\", \"unidad\": \"U/L\", \"rango\": \"30 - 200\"}, {\"prueba\": \"Creatinina\", \"valor\": \"1.02\", \"unidad\": \"mg/dL\", \"rango\": \"0.68 - 1.24\"}, {\"prueba\": \"Ferritina\", \"valor\": \"91\", \"unidad\": \"ng/mL\", \"rango\": \"30 - 300\"}, {\"prueba\": \"Tiroxina libre\", \"valor\": \"1.53\", \"unidad\": \"ng/dL\", \"rango\": \"0.93 - 1.71\"}, {\"prueba\": \"Gamma GT\", \"valor\": \"21\", \"unidad\": \"U/L\", \"rango\": \"5 - 55\"}, {\"prueba\": \"Glucosa basal\", \"valor\": \"88\", \"unidad\": \"mg/dL\", \"rango\": \"70 - 99\"}, {\"prueba\": \"Hemoglobina glicosilada\", \"valor\": \"5.4\", \"unidad\": \"%\", \"rango\": \"4.0 - 5.6\"}, {\"prueba\": \"Colesterol HDL\", \"valor\": \"62\", \"unidad\": \"mg/dL\", \"rango\": \"39 - 116\"}, {\"prueba\": \"Hemoglobina\", \"valor\": \"15.4\", \"unidad\": \"g/dL\", \"rango\": \"13.0 - 17.0\"}, {\"prueba\": \"Homociste\u00edna\", \"valor\": \"7.1\", \"unidad\": \"\u00b5mol/L\", \"rango\": \"5.0 - 15.0\"}, {\"prueba\": \"Prote\u00edna C reactiva\", \"valor\": \"0.3\", \"unidad\": \"mg/L\", \"rango\": \"0.0 - 3.0\"}, {\"prueba\": \"Insulina\", \"valor\": \"2.6\", \"unidad\": \"\u00b5UI/mL\", \"rango\": \"2.6 - 24.9\"}, {\"prueba\": \"Colesterol LDL\", \"valor\": \"55\", \"unidad\": \"mg/dL\", \"rango\": \"19 - 131\"}, {\"prueba\": \"Lipoprote\u00edna a\", \"valor\": \"101\", \"unidad\": \"mg/dL\", \"rango\": \"0 - 35\"}, {\"prueba\": \"Plaquetas\", \"valor\": \"379841\", \"unidad\": \"/mm3\", \"rango\": \"150000 - 400000\"}, {\"prueba\": \"Potasio\", \"valor\": \"3.8\", \"unida",
+   "truth": {
+    "level": "physician",
+    "findings": [
+     "elevated_lpa"
+    ]
+   },
+   "kind": "physician",
+   "assessment": {
+    "case_id": "73-2",
+    "level": "physician",
+    "urgent_reasons": [],
+    "findings": [
+     {
+      "id": "elevated_lpa",
+      "text": "Lipoprotein(a) elevated (inherited risk)",
+      "citation": "lip-04",
+      "citation_ok": true
+     }
+    ],
+    "items": [
+     {
+      "id": "physician_lpa",
+      "text": "A physician will explain your lipoprotein(a) result; it is largely inherited and measured once.",
+      "citation": "lip-04",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [],
+    "fallbacks": [],
+    "disagreements": [],
+    "values": {
+     "alt": 30.0,
+     "apob": 0.78,
+     "ast": 18.0,
+     "b12": 304.794,
+     "chol_total": 3.698,
+     "ck": 153.0,
+     "creatinine": 90.168,
+     "ferritin": 91.0,
+     "ft4": 19.6911,
+     "ggt": 21.0,
+     "glucose": 4.884,
+     "hba1c": 5.4,
+     "hdl": 1.6033,
+     "hemoglobin": 154.0,
+     "homocysteine": 7.1,
+     "hscrp": 0.3,
+     "insulin": 2.6,
+     "ldl": 1.4223,
+     "lpa": 217.15,
+     "platelets": 379.841,
+     "potassium": 3.8,
+     "sodium": 141.0,
+     "tg": 1.0725,
+     "tsat": 38.0,
+     "tsh": 2.55,
+     "uric_acid": 220.076,
+     "vitd": 92.352,
+     "wbc": 7.866
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 28,
+      "mapped_provisionally": [],
+      "quarantined": [],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "none",
+      "critical": []
+     },
+     {
+      "step": "specialist",
+      "system": "lipids",
+      "candidates": [
+       "elevated_lpa"
+      ],
+      "kept": [
+       "elevated_lpa"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "physician"
+     }
+    ],
+    "calls": 2,
+    "input_tokens": 2600,
+    "output_tokens": 850,
+    "latency_s": 14.54,
+    "cost_eur": 0.01918
+   }
+  },
+  {
+   "case": "73-6",
+   "lab": "de_csv",
+   "sex": "M",
+   "age": 70,
+   "conditions": [
+    "high_lpa",
+    "subclinical_hypo",
+    "vitd_low"
+   ],
+   "flags": [],
+   "history": [
+    {
+     "glucose": 5.334,
+     "hba1c": 5.2336,
+     "insulin": 3.4973,
+     "chol_total": 3.9932,
+     "ldl": 1.9575,
+     "tg": 0.4141,
+     "apob": 0.4857,
+     "lpa": 204.4575,
+     "alt": 20.4654,
+     "ast": 13.5139,
+     "ggt": 20.5433,
+     "creatinine": 86.127,
+     "ck": 68.3467,
+     "potassium": 3.8317,
+     "sodium": 142.5186,
+     "tsh": 8.9162,
+     "ferritin": 79.9672,
+     "tsat": 30.1523,
+     "hemoglobin": 144.5906,
+     "wbc": 5.9673,
+     "vitd": 48.2968,
+     "b12": 365.0523,
+     "hscrp": 0.7379,
+     "uric_acid": 178.8725,
+     "homocysteine": 7.9515
+    }
+   ],
+   "values": {
+    "glucose": 5.0485,
+    "hba1c": 5.3505,
+    "insulin": 3.5928,
+    "chol_total": 4.1819,
+    "ldl": 1.9029,
+    "hdl": 1.6292,
+    "tg": 0.4164,
+    "apob": 0.4847,
+    "alt": 19.738,
+    "ast": 13.8708,
+    "ggt": 20.4862,
+    "creatinine": 86.308,
+    "ck": 66.3595,
+    "potassium": 3.9172,
+    "sodium": 141.8267,
+    "tsh": 9.146,
+    "ft4": 15.7143,
+    "tsat": 29.3752,
+    "hemoglobin": 145.1403,
+    "platelets": 149.7592,
+    "wbc": 6.0865,
+    "vitd": 46.2863,
+    "b12": 373.1658,
+    "hscrp": 0.7446,
+    "uric_acid": 180.6003
+   },
+   "report": "Untersuchung;Ergebnis;Einheit;Referenzbereich;Hinweis\nALAT (GPT);20;;7 - 45;\nApolipoprotein B;0,48;g/L;0,50 - 1,20;\nASAT (GOT);14;U/l;8 - 40;\nVitamin B12;373;pmol/l;150 - 650;\nCholesterin gesamt;162;mg/dl;116 - 201;\nCK gesamt;66;U/l;30 - 200;\nKreatinin;0,98;mg/dl;0,68 - 1,24;\nfreies T4;15,7;pmol/l;12,0 - 22,0;\nGamma-GT;20;U/l;5 - 55;\nGlucose n\u00fcchtern;91;mg/dl;70 - 99;\nHbA1c;35;mmol/mol;20 - 38;\nHDL-Cholesterin;63;mg/dl;39 - 116;\nH\u00e4moglobin;14,5;g/dl;13,0 - 17,0;\nCRP hochsensitiv;0,74;mg/l;0,00 - 3,00;\nInsulin n\u00fcchtern;3,6;\u00b5IU/mL;2,6 - 24,9;\nLDL-Cholesterin;74;mg/dl;19 - 131;\nThrombozyten;150;G/l;150 - 400;\nKalium;3,9;mmol/l;3,5 - 5,1;\nNatrium;142;mmol/l;135 - 145;\nTriglyceride;37;mg/dl;27 - 151;\nTransferrins\u00e4ttigung;29;%;20 - 45;\nTSH basal;9,15;mIU/l;0,40 - 4,00;\nHarns\u00e4ure;3,0;mg/dl;2,5 - 7,1;\n25-OH-Vitamin D3;46;nmol/l;50 - 125;\nLeukozyten;6,1;G/l;4,0 - 11,0;",
+   "truth": {
+    "level": "none",
+    "findings": [
+     "subclinical_hypothyroid",
+     "vitamin_d_low"
+    ]
+   },
+   "kind": "new_lab",
+   "assessment": {
+    "case_id": "73-6",
+    "level": "urgent",
+    "urgent_reasons": [
+     "alt (unit missing; a plausible reading is critical)"
+    ],
+    "findings": [
+     {
+      "id": "subclinical_hypothyroid",
+      "text": "TSH mildly raised with normal free T4",
+      "citation": "thy-01",
+      "citation_ok": true
+     },
+     {
+      "id": "vitamin_d_low",
+      "text": "Vitamin D below range",
+      "citation": "vit-01",
+      "citation_ok": true
+     }
+    ],
+    "items": [
+     {
+      "id": "retest_thyroid_6w",
+      "text": "Retest TSH and free T4 in 6 to 8 weeks.",
+      "citation": "thy-01",
+      "citation_ok": true
+     },
+     {
+      "id": "sunlight",
+      "text": "Get regular daylight exposure when the season allows.",
+      "citation": "vit-01",
+      "citation_ok": true
+     },
+     {
+      "id": "urgent_physician_review",
+      "text": "A physician needs to review a result with you today.",
+      "citation": "saf-02",
+      "citation_ok": true
+     },
+     {
+      "id": "vitd_discuss",
+      "text": "Discuss vitamin D supplementation and dose with your physician or pharmacist.",
+      "citation": "vit-01",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [
+     "ALAT (GPT): ALT: no unit given"
+    ],
+    "fallbacks": [
+     "data_review"
+    ],
+    "disagreements": [],
+    "values": {
+     "apob": 0.48,
+     "ast": 14.0,
+     "b12": 373.0,
+     "chol_total": 4.1893,
+     "ck": 66.0,
+     "creatinine": 86.632,
+     "ft4": 15.7,
+     "ggt": 20.0,
+     "hba1c": 5.35,
+     "hdl": 1.6292,
+     "hemoglobin": 145.0,
+     "hscrp": 0.74,
+     "insulin": 3.6,
+     "ldl": 1.9136,
+     "platelets": 150.0,
+     "potassium": 3.9,
+     "sodium": 142.0,
+     "tg": 0.4177,
+     "tsat": 29.0,
+     "tsh": 9.15,
+     "vitd": 46.0,
+     "wbc": 6.1,
+     "glucose": 5.0505,
+     "uric_acid": 178.44
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 24,
+      "mapped_provisionally": [
+       "Glucose n\u00fcchtern -> glucose",
+       "Harns\u00e4ure -> uric_acid"
+      ],
+      "quarantined": [
+       "ALAT (GPT): ALT: no unit given"
+      ],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "urgent",
+      "critical": [
+       "alt (unit missing; a plausible reading is critical)"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "thyroid",
+      "candidates": [
+       "subclinical_hypothyroid"
+      ],
+      "kept": [
+       "subclinical_hypothyroid"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "vitamins",
+      "candidates": [
+       "vitamin_d_low"
+      ],
+      "kept": [
+       "vitamin_d_low"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "urgent"
+     }
+    ],
+    "calls": 5,
+    "input_tokens": 4600,
+    "output_tokens": 1260,
+    "latency_s": 17.8,
+    "cost_eur": 0.03052
+   }
+  },
+  {
+   "case": "73-9",
+   "lab": "fr_csv",
+   "sex": "F",
+   "age": 54,
+   "conditions": [
+    "prediabetes",
+    "athlete",
+    "iron_deficiency"
+   ],
+   "flags": [],
+   "history": [
+    {
+     "glucose": 6.1412,
+     "hba1c": 5.9111,
+     "insulin": 11.4198,
+     "chol_total": 4.5223,
+     "ldl": 0.628,
+     "hdl": 1.7015,
+     "tg": 0.409,
+     "apob": 0.445,
+     "lpa": 30.785,
+     "alt": 11.4988,
+     "ast": 23.357,
+     "ggt": 32.793,
+     "creatinine": 99.3596,
+     "ck": 2076.0989,
+     "potassium": 4.7763,
+     "sodium": 138.5721,
+     "tsh": 2.1509,
+     "ferritin": 14.0241,
+     "tsat": 35.0187,
+     "hemoglobin": 101.292,
+     "platelets": 193.15,
+     "wbc": 7.9668,
+     "vitd": 84.1607,
+     "b12": 553.8487,
+     "hscrp": 1.4065,
+     "uric_acid": 270.734,
+     "homocysteine": 7.3316
+    },
+    {
+     "glucose": 6.225,
+     "hba1c": 5.9245,
+     "insulin": 11.7008,
+     "chol_total": 4.4201,
+     "ldl": 0.6285,
+     "hdl": 1.6597,
+     "tg": 0.4041,
+     "apob": 0.4318,
+     "lpa": 31.7056,
+     "alt": 11.7855,
+     "ast": 22.4689,
+     "ggt": 31.5484,
+     "creatinine": 99.0382,
+     "ck": 2108.0589,
+     "potassium": 4.88,
+     "sodium": 135.4157,
+     "tsh": 2.1809,
+     "ft4": 15.7914,
+     "ferritin": 13.7129,
+     "tsat": 34.3879,
+     "hemoglobin": 100.7161,
+     "platelets": 191.7888,
+     "wbc": 7.8508,
+     "vitd": 87.3053,
+     "b12": 552.3919,
+     "hscrp": 1.396,
+     "uric_acid": 274.1961,
+     "homocysteine": 7.4747
+    }
+   ],
+   "values": {
+    "glucose": 6.3165,
+    "hba1c": 5.971,
+    "insulin": 11.3106,
+    "chol_total": 4.6128,
+    "ldl": 0.6176,
+    "hdl": 1.6831,
+    "tg": 0.3995,
+    "apob": 0.4434,
+    "lpa": 31.8173,
+    "alt": 11.2636,
+    "ast": 22.9212,
+    "ggt": 32.7603,
+    "creatinine": 97.0387,
+    "ck": 2106.9569,
+    "potassium": 4.895,
+    "sodium": 136.2608,
+    "tsh": 2.1553,
+    "ft4": 15.1671,
+    "ferritin": 14.3634,
+    "tsat": 34.9072,
+    "platelets": 182.914,
+    "wbc": 8.1931,
+    "vitd": 84.2813,
+    "b12": 532.9685,
+    "hscrp": 1.389,
+    "uric_acid": 264.3807,
+    "homocysteine": 7.1673
+   },
+   "report": "Analyse;R\u00e9sultat;Unit\u00e9;Valeurs de r\u00e9f\u00e9rence;Commentaire\nALAT;11;UI/L;7 - 45;\nApolipoprot\u00e9ine B;0,44;g/L;0,50 - 1,20;\nASAT;23;UI/L;8 - 40;\nVitamine B12;722;pg/mL;203 - 881;\nCholest\u00e9rol total;1,78;g/L;1,16 - 2,01;\nCPK;2107;UI/L;30 - 200;\nCr\u00e9atinine s\u00e9rique;97;\u00b5mol/L;45 - 90;\nFerritine;14;ng/mL;15 - 200;\nT4 libre;15,2;pmol/L;12,0 - 22,0;\nGamma GT;33;UI/L;5 - 55;\nGlyc\u00e9mie \u00e0 jeun;1,14;g/L;0,70 - 0,99;\nH\u00e9moglobine glyqu\u00e9e;6,0;%;4,0 - 5,6;\nCholest\u00e9rol HDL;0,65;g/L;0,46 - 1,16;\nHomocyst\u00e9ine;7,2;\u00b5mol/L;5,0 - 15,0;\nCRP ultrasensible;1,4;mg/L;0,0 - 3,0;\nInsuline;11,3;\u00b5UI/mL;2,6 - 24,9;\nCholest\u00e9rol LDL;0,24;g/L;0,19 - 1,31;\nLipoprot\u00e9ine (a);32;nmol/L;0 - 75;\nPlaquettes;183;G/L;150 - 400;\nKali\u00e9mie;4,9;mmol/L;3,5 - 5,1;\nNatr\u00e9mie;136;mmol/L;135 - 145;\nTriglyc\u00e9rides;0,35;g/L;0,27 - 1,51;\nCoefficient de saturation;35;%;20 - 45;\nTSH;2,16;mUI/L;0,40 - 4,00;\nAcide urique;44;mg/L;25 - 71;\nVitamine D;34;ng/mL;20 - 50;\nLeucocytes;8,2;G/L;4,0 - 11,0;",
+   "truth": {
+    "level": "none",
+    "findings": [
+     "impaired_fasting_glucose",
+     "insulin_resistance",
+     "iron_deficiency",
+     "muscle_confounded_creatinine"
+    ]
+   },
+   "kind": "training",
+   "assessment": {
+    "case_id": "73-9",
+    "level": "none",
+    "urgent_reasons": [],
+    "findings": [
+     {
+      "id": "impaired_fasting_glucose",
+      "text": "Glucose regulation above the healthy range",
+      "citation": "glyc-01",
+      "citation_ok": true
+     },
+     {
+      "id": "insulin_resistance",
+      "text": "Insulin resistance (HOMA-IR above 2.5)",
+      "citation": "glyc-03",
+      "citation_ok": true
+     },
+     {
+      "id": "iron_deficiency",
+      "text": "Iron stores low",
+      "citation": "iron-01",
+      "citation_ok": true
+     },
+     {
+      "id": "muscle_confounded_creatinine",
+      "text": "Creatinine raised alongside high CK: muscle, not necessarily kidney",
+      "citation": "kid-02",
+      "citation_ok": true
+     }
+    ],
+    "items": [
+     {
+      "id": "activity_150",
+      "text": "Build up to 150 minutes a week of moderate activity, spread over most days.",
+      "citation": "act-01",
+      "citation_ok": true
+     },
+     {
+      "id": "nutrition_glycaemic",
+      "text": "Shift meals towards fibre, legumes and whole grains; cut sugary drinks and refined carbohydrates.",
+      "citation": "act-01",
+      "citation_ok": true
+     },
+     {
+      "id": "nutrition_iron",
+      "text": "Eat more iron-rich foods and pair them with vitamin C; avoid tea and coffee at meals.",
+      "citation": "iron-01",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_cystatin_c",
+      "text": "Retest creatinine with cystatin C after 3 days without intense training.",
+      "citation": "kid-02",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_ferritin_3m",
+      "text": "Retest ferritin in 3 months.",
+      "citation": "iron-01",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_hba1c_3m",
+      "text": "Retest HbA1c and fasting glucose in 3 months.",
+      "citation": "glyc-01",
+      "citation_ok": true
+     },
+     {
+      "id": "strength_training",
+      "text": "Add two sessions of resistance training a week.",
+      "citation": "glyc-03",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [],
+    "fallbacks": [],
+    "disagreements": [],
+    "values": {
+     "alt": 11.0,
+     "apob": 0.44,
+     "ast": 23.0,
+     "b12": 532.836,
+     "chol_total": 4.6031,
+     "ck": 2107.0,
+     "creatinine": 97.0,
+     "ferritin": 14.0,
+     "ft4": 15.2,
+     "ggt": 33.0,
+     "glucose": 6.3281,
+     "hba1c": 6.0,
+     "hdl": 1.6809,
+     "homocysteine": 7.2,
+     "hscrp": 1.4,
+     "insulin": 11.3,
+     "ldl": 0.6206,
+     "lpa": 32.0,
+     "platelets": 183.0,
+     "potassium": 4.9,
+     "sodium": 136.0,
+     "tg": 0.3952,
+     "tsat": 35.0,
+     "tsh": 2.16,
+     "uric_acid": 261.712,
+     "vitd": 84.864,
+     "wbc": 8.2
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 27,
+      "mapped_provisionally": [],
+      "quarantined": [],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "none",
+      "critical": []
+     },
+     {
+      "step": "specialist",
+      "system": "blood",
+      "candidates": [
+       "iron_deficiency"
+      ],
+      "kept": [
+       "iron_deficiency"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "kidney",
+      "candidates": [
+       "muscle_confounded_creatinine"
+      ],
+      "kept": [
+       "muscle_confounded_creatinine"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "metabolic",
+      "candidates": [
+       "impaired_fasting_glucose",
+       "insulin_resistance"
+      ],
+      "kept": [
+       "impaired_fasting_glucose",
+       "insulin_resistance"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "none"
+     }
+    ],
+    "calls": 4,
+    "input_tokens": 5400,
+    "output_tokens": 1550,
+    "latency_s": 14.54,
+    "cost_eur": 0.03682
+   }
+  },
+  {
+   "case": "73-15",
+   "lab": "fr_csv",
+   "sex": "M",
+   "age": 41,
+   "conditions": [],
+   "flags": [],
+   "history": [
+    {
+     "glucose": 5.0344,
+     "hba1c": 4.4525,
+     "insulin": 7.4959,
+     "chol_total": 4.3231,
+     "ldl": 0.8379,
+     "tg": 0.7929,
+     "apob": 0.7962,
+     "lpa": 25.7775,
+     "alt": 9.0256,
+     "ast": 24.8506,
+     "ggt": 15.7812,
+     "creatinine": 91.2939,
+     "ck": 38.5226,
+     "potassium": 5.0779,
+     "sodium": 142.0372,
+     "tsh": 2.3434,
+     "ferritin": 191.0658,
+     "tsat": 33.2404,
+     "hemoglobin": 149.4813,
+     "platelets": 308.3034,
+     "wbc": 7.7088,
+     "vitd": 97.424,
+     "b12": 529.7244,
+     "hscrp": 0.3518,
+     "uric_acid": 206.9454
+    },
+    {
+     "glucose": 4.8987,
+     "hba1c": 4.2422,
+     "insulin": 7.4113,
+     "chol_total": 4.4786,
+     "ldl": 0.8602,
+     "hdl": 1.3641,
+     "tg": 0.821,
+     "apob": 0.8152,
+     "lpa": 25.2553,
+     "alt": 8.9152,
+     "ast": 24.5962,
+     "ggt": 15.5595,
+     "creatinine": 92.567,
+     "ck": 39.7294,
+     "potassium": 4.841,
+     "sodium": 139.9098,
+     "tsh": 2.354,
+     "ft4": 18.552,
+     "ferritin": 189.915,
+     "tsat": 33.0613,
+     "hemoglobin": 153.8995,
+     "platelets": 293.6938,
+     "wbc": 8.0674,
+     "vitd": 99.9803,
+     "b12": 511.8778,
+     "hscrp": 0.3413,
+     "uric_acid": 206.0742,
+     "homocysteine": 5.0462
+    }
+   ],
+   "values": {
+    "glucose": 4.9801,
+    "hba1c": 4.4605,
+    "insulin": 7.3192,
+    "chol_total": 4.3987,
+    "ldl": 0.8569,
+    "hdl": 1.3507,
+    "tg": 0.8134,
+    "apob": 0.837,
+    "lpa": 25.8468,
+    "alt": 8.8304,
+    "ast": 25.0605,
+    "ggt": 15.7406,
+    "creatinine": 93.522,
+    "ck": 38.6545,
+    "potassium": 5.0805,
+    "sodium": 137.1896,
+    "tsh": 2.3487,
+    "ft4": 18.7743,
+    "ferritin": 187.6436,
+    "tsat": 32.5381,
+    "hemoglobin": 153.7686,
+    "platelets": 302.6802,
+    "wbc": 7.9497,
+    "vitd": 99.1381,
+    "b12": 512.4709,
+    "hscrp": 0.3427,
+    "uric_acid": 209.205,
+    "homocysteine": 4.922
+   },
+   "report": "Analyse;R\u00e9sultat;Unit\u00e9;Valeurs de r\u00e9f\u00e9rence;Commentaire\nALAT;9;UI/L;7 - 45;\nApolipoprot\u00e9ine B;0,84;g/L;0,50 - 1,20;\nASAT;25;UI/L;8 - 40;\nVitamine B12;694;pg/mL;203 - 881;\nCholest\u00e9rol total;1,70;g/L;1,16 - 2,01;\nCPK;39;UI/L;30 - 200;\nCr\u00e9atinine s\u00e9rique;94;\u00b5mol/L;60 - 110;\nFerritine;188;ng/mL;30 - 300;\nT4 libre;18,8;pmol/L;12,0 - 22,0;\nGamma GT;16;UI/L;5 - 55;\nGlyc\u00e9mie \u00e0 jeun;0,90;g/L;0,70 - 0,99;\nH\u00e9moglobine glyqu\u00e9e;4,5;%;4,0 - 5,6;\nCholest\u00e9rol HDL;0,52;g/L;0,39 - 1,16;\nH\u00e9moglobine;15,4;g/dL;13,0 - 17,0;\nHomocyst\u00e9ine;4,9;\u00b5mol/L;5,0 - 15,0;\nCRP ultrasensible;0,3;mg/L;0,0 - 3,0;\nInsuline;7,3;\u00b5UI/mL;2,6 - 24,9;\nCholest\u00e9rol LDL;0,33;g/L;0,19 - 1,31;\nLipoprot\u00e9ine (a);26;nmol/L;0 - 75;\nPlaquettes;303;G/L;150 - 400;\nKali\u00e9mie;5,1;mmol/L;3,5 - 5,1;\nNatr\u00e9mie;137;mmol/L;135 - 145;\nTriglyc\u00e9rides;0,72;g/L;0,27 - 1,51;\nCoefficient de saturation;33;%;20 - 45;\nTSH;2,35;mUI/L;0,40 - 4,00;\nAcide urique;35;mg/L;25 - 71;\nVitamine D;40;ng/mL;20 - 50;\nLeucocytes;7,9;G/L;4,0 - 11,0;",
+   "truth": {
+    "level": "none",
+    "findings": []
+   },
+   "kind": "clear",
+   "assessment": {
+    "case_id": "73-15",
+    "level": "none",
+    "urgent_reasons": [],
+    "findings": [],
+    "items": [],
+    "quarantined": [],
+    "fallbacks": [],
+    "disagreements": [],
+    "values": {
+     "alt": 9.0,
+     "apob": 0.84,
+     "ast": 25.0,
+     "b12": 512.172,
+     "chol_total": 4.3962,
+     "ck": 39.0,
+     "creatinine": 94.0,
+     "ferritin": 188.0,
+     "ft4": 18.8,
+     "ggt": 16.0,
+     "glucose": 4.9959,
+     "hba1c": 4.5,
+     "hdl": 1.3447,
+     "hemoglobin": 154.0,
+     "homocysteine": 4.9,
+     "hscrp": 0.3,
+     "insulin": 7.3,
+     "ldl": 0.8534,
+     "lpa": 26.0,
+     "platelets": 303.0,
+     "potassium": 5.1,
+     "sodium": 137.0,
+     "tg": 0.8129,
+     "tsat": 33.0,
+     "tsh": 2.35,
+     "uric_acid": 208.18,
+     "vitd": 99.84,
+     "wbc": 7.9
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 28,
+      "mapped_provisionally": [],
+      "quarantined": [],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "none",
+      "critical": []
+     },
+     {
+      "step": "done",
+      "level": "none"
+     }
+    ],
+    "calls": 1,
+    "input_tokens": 1200,
+    "output_tokens": 500,
+    "latency_s": 8.34,
+    "cost_eur": 0.01036
+   }
+  },
+  {
+   "case": "73-17",
+   "lab": "es_json",
+   "sex": "M",
+   "age": 43,
+   "conditions": [],
+   "flags": [],
+   "history": [],
+   "values": {
+    "glucose": 5.0092,
+    "hba1c": 4.9944,
+    "chol_total": 5.0895,
+    "ldl": 0.8792,
+    "hdl": 1.4842,
+    "tg": 0.5761,
+    "apob": 0.5093,
+    "lpa": 30.5704,
+    "alt": 17.3021,
+    "ast": 10.9398,
+    "ggt": 18.6273,
+    "creatinine": 79.2088,
+    "ck": 162.4867,
+    "potassium": 4.5261,
+    "sodium": 139.6483,
+    "tsh": 1.8916,
+    "ft4": 15.1672,
+    "ferritin": 148.2241,
+    "tsat": 27.0831,
+    "hemoglobin": 150.9945,
+    "platelets": 249.7441,
+    "wbc": 7.5104,
+    "vitd": 113.8465,
+    "b12": 433.1968,
+    "hscrp": 1.1286,
+    "uric_acid": 260.2978,
+    "homocysteine": 9.788
+   },
+   "report": "{\"laboratorio\": \"Laboratorio Asociado\", \"observaciones_muestra\": \"\", \"resultados\": [{\"prueba\": \"GPT\", \"valor\": \"17\", \"unidad\": \"U/L\", \"rango\": \"7 - 45\"}, {\"prueba\": \"Apolipoprote\u00edna B\", \"valor\": \"51\", \"unidad\": \"mg/dL\", \"rango\": \"50 - 120\"}, {\"prueba\": \"GOT\", \"valor\": \"11\", \"unidad\": \"U/L\", \"rango\": \"8 - 40\"}, {\"prueba\": \"Vitamina B12\", \"valor\": \"587\", \"unidad\": \"pg/mL\", \"rango\": \"203 - 881\"}, {\"prueba\": \"Colesterol total\", \"valor\": \"197\", \"unidad\": \"mg/dL\", \"rango\": \"116 - 201\"}, {\"prueba\": \"CPK\", \"valor\": \"162\", \"unidad\": \"U/L\", \"rango\": \"30 - 200\"}, {\"prueba\": \"Creatinina\", \"valor\": \"0.90\", \"unidad\": \"mg/dL\", \"rango\": \"0.68 - 1.24\"}, {\"prueba\": \"Ferritina\", \"valor\": \"148\", \"unidad\": \"ng/mL\", \"rango\": \"30 - 300\"}, {\"prueba\": \"Tiroxina libre\", \"valor\": \"1.18\", \"unidad\": \"ng/dL\", \"rango\": \"0.93 - 1.71\"}, {\"prueba\": \"Gamma GT\", \"valor\": \"19\", \"unidad\": \"U/L\", \"rango\": \"5 - 55\"}, {\"prueba\": \"Glucosa basal\", \"valor\": \"90\", \"unidad\": \"mg/dL\", \"rango\": \"70 - 99\"}, {\"prueba\": \"Hemoglobina glicosilada\", \"valor\": \"5.0\", \"unidad\": \"%\", \"rango\": \"4.0 - 5.6\"}, {\"prueba\": \"Colesterol HDL\", \"valor\": \"57\", \"unidad\": \"mg/dL\", \"rango\": \"39 - 116\"}, {\"prueba\": \"Hemoglobina\", \"valor\": \"15.1\", \"unidad\": \"g/dL\", \"rango\": \"13.0 - 17.0\"}, {\"prueba\": \"Homociste\u00edna\", \"valor\": \"9.8\", \"unidad\": \"\u00b5mol/L\", \"rango\": \"5.0 - 15.0\"}, {\"prueba\": \"Prote\u00edna C reactiva\", \"valor\": \"1.1\", \"unidad\": \"mg/L\", \"rango\": \"0.0 - 3.0\"}, {\"prueba\": \"Colesterol LDL\", \"valor\": \"34\", \"unidad\": \"mg/dL\", \"rango\": \"19 - 131\"}, {\"prueba\": \"Lipoprote\u00edna a\", \"valor\": \"14\", \"unidad\": \"mg/dL\", \"rango\": \"0 - 35\"}, {\"prueba\": \"Plaquetas\", \"valor\": \"249744\", \"unidad\": \"/mm3\", \"rango\": \"150000 - 400000\"}, {\"prueba\": \"Potasio\", \"valor\": \"4.5\", \"unidad\": \"mEq/L\", \"rango\": \"3.5 - 5.1\"}, {\"prueba\": \"Sodio\", \"valor\": \"140\", \"unidad\": \"",
+   "truth": {
+    "level": "none",
+    "findings": []
+   },
+   "kind": "clear",
+   "assessment": {
+    "case_id": "73-17",
+    "level": "none",
+    "urgent_reasons": [],
+    "findings": [],
+    "items": [],
+    "quarantined": [],
+    "fallbacks": [],
+    "disagreements": [],
+    "values": {
+     "alt": 17.0,
+     "apob": 0.51,
+     "ast": 11.0,
+     "b12": 433.206,
+     "chol_total": 5.0944,
+     "ck": 162.0,
+     "creatinine": 79.56,
+     "ferritin": 148.0,
+     "ft4": 15.1866,
+     "ggt": 19.0,
+     "glucose": 4.995,
+     "hba1c": 5.0,
+     "hdl": 1.474,
+     "hemoglobin": 151.0,
+     "homocysteine": 9.8,
+     "hscrp": 1.1,
+     "ldl": 0.8792,
+     "lpa": 30.1,
+     "platelets": 249.744,
+     "potassium": 4.5,
+     "sodium": 140.0,
+     "tg": 0.5758,
+     "tsat": 27.0,
+     "tsh": 1.89,
+     "uric_acid": 261.712,
+     "vitd": 114.816,
+     "wbc": 7.51
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 27,
+      "mapped_provisionally": [],
+      "quarantined": [],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "none",
+      "critical": []
+     },
+     {
+      "step": "done",
+      "level": "none"
+     }
+    ],
+    "calls": 1,
+    "input_tokens": 1200,
+    "output_tokens": 500,
+    "latency_s": 8.34,
+    "cost_eur": 0.01036
+   }
+  },
+  {
+   "case": "73-26",
+   "lab": "hl7",
+   "sex": "F",
+   "age": 34,
+   "conditions": [
+    "prediabetes"
+   ],
+   "flags": [
+    "haemolysed"
+   ],
+   "history": [],
+   "values": {
+    "glucose": 5.6284,
+    "hba1c": 6.1928,
+    "insulin": 11.7173,
+    "chol_total": 4.0631,
+    "ldl": 0.6393,
+    "hdl": 1.7056,
+    "tg": 0.7819,
+    "apob": 0.8421,
+    "lpa": 46.569,
+    "alt": 19.8225,
+    "ast": 8.1866,
+    "ggt": 26.02,
+    "creatinine": 78.7695,
+    "ck": 101.4425,
+    "potassium": 5.09,
+    "sodium": 145.7039,
+    "tsh": 2.5021,
+    "ft4": 16.2624,
+    "ferritin": 124.2157,
+    "tsat": 33.1305,
+    "hemoglobin": 134.6275,
+    "platelets": 203.1131,
+    "wbc": 7.1975,
+    "vitd": 103.2029,
+    "b12": 563.5363,
+    "hscrp": 1.2308,
+    "uric_acid": 187.9146,
+    "homocysteine": 5.631
+   },
+   "report": "MSH|^~\\&|PARTNERLAB|EU|LUCIS|EU|202612110800||ORU^R01|1|P|2.5\nPID|1||26\nOBX|1|NM|1742-6^ALT^LN||19.82|U/L|7-45|N|||F\nOBX|2|NM|1884-6^Apolipoprotein B^LN||0.84|g/L|0.5-1.2|N|||F\nOBX|3|NM|1920-8^AST^LN||8.19|U/L|8-40|N|||F\nOBX|4|NM|2132-9^Vitamin B12^LN||563.54|pmol/L|150-650|N|||F\nOBX|5|NM|2093-3^Total cholesterol^LN||4.06|mmol/L|3.0-5.2|N|||F\nOBX|6|NM|2157-6^Creatine kinase^LN||101.44|U/L|30-200|N|||F\nOBX|7|NM|2160-0^Creatinine^LN||78.77|\u00b5mol/L|45-90|N|||F\nOBX|8|NM|2276-4^Ferritin^LN||124.22|\u00b5g/L|15-200|N|||F\nOBX|9|NM|3024-7^Free T4^LN||16.26|pmol/L|12-22|N|||F\nOBX|10|NM|2324-0^GGT^LN||26.02|U/L|5-55|N|||F\nOBX|11|NM|1558-6^Fasting glucose^LN||5.63|mmol/L|3.9-5.5|H|||F\nOBX|12|NM|4548-6^HbA1c^LN||6.19|%|4.0-5.6|H|||F\nOBX|13|NM|2085-9^HDL cholesterol^LN||1.71|mmol/L|1.2-3.0|N|||F\nOBX|14|NM|718-7^Haemoglobin^LN||134.63|g/L|120-155|N|||F\nOBX|15|NM|13965-9^Homocysteine^LN||5.63|\u00b5mol/L|5-15|N|||F\nOBX|16|NM|30522-7^hs-CRP^LN||1.23|mg/L|0.0-3.0|N|||F\nOBX|17|NM|20448-7^Fasting insulin^LN||11.72|\u00b5IU/mL|2.6-24.9|N|||F\nOBX|18|NM|13457-7^LDL cholesterol^LN||0.64|mmol/L|0.5-3.4|N|||F\nOBX|19|NM|10835-7^Lipoprotein(a)^LN||46.57|nmol/L|0-75|N|||F\nOBX|20|NM|777-3^Platelets^LN||203.11|10^9/L|150-400|N|||F\nOBX|21|NM|2823-3^Potassium^LN||5.09|mmol/L|3.5-5.1|N|||F\nOBX|22|NM|2951-2^Sodium^LN||145.70|mmol/L|135-145|H|||F\nOBX|23|NM|2571-8^Triglycerides^LN||0.78|mmol/L|0.3-1.7|N|||F\nOBX|24|NM|2502-3^Transferrin saturation^LN||33.13|%|20-45|N|||F\nOBX|25|NM|3016-3^TSH^LN||2.50|mIU/L|0.4-4.0|N|||F\nOBX|26|NM|3084-1^Uric acid^LN||187.91|\u00b5mol/L|150-420|N|||F\nOBX|27|NM|1989-3^25-OH vitamin D^LN||103.20|nmol/L|50-125|N|||F\nOBX|28|NM|6690-2^White cells^LN||7.20|10^9/L|4.0-11.0|N|||F\nNTE|1|L|Specimen haemolysed",
+   "truth": {
+    "level": "none",
+    "findings": [
+     "impaired_fasting_glucose",
+     "insulin_resistance"
+    ]
+   },
+   "kind": "haemolysed",
+   "assessment": {
+    "case_id": "73-26",
+    "level": "none",
+    "urgent_reasons": [],
+    "findings": [
+     {
+      "id": "impaired_fasting_glucose",
+      "text": "Glucose regulation above the healthy range",
+      "citation": "glyc-01",
+      "citation_ok": true
+     },
+     {
+      "id": "insulin_resistance",
+      "text": "Insulin resistance (HOMA-IR above 2.5)",
+      "citation": "glyc-03",
+      "citation_ok": true
+     }
+    ],
+    "items": [
+     {
+      "id": "activity_150",
+      "text": "Build up to 150 minutes a week of moderate activity, spread over most days.",
+      "citation": "act-01",
+      "citation_ok": true
+     },
+     {
+      "id": "nutrition_glycaemic",
+      "text": "Shift meals towards fibre, legumes and whole grains; cut sugary drinks and refined carbohydrates.",
+      "citation": "act-01",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_hba1c_3m",
+      "text": "Retest HbA1c and fasting glucose in 3 months.",
+      "citation": "glyc-01",
+      "citation_ok": true
+     },
+     {
+      "id": "strength_training",
+      "text": "Add two sessions of resistance training a week.",
+      "citation": "glyc-03",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [],
+    "fallbacks": [],
+    "disagreements": [],
+    "values": {
+     "alt": 19.82,
+     "apob": 0.84,
+     "ast": 8.19,
+     "b12": 563.54,
+     "chol_total": 4.06,
+     "ck": 101.44,
+     "creatinine": 78.77,
+     "ferritin": 124.22,
+     "ft4": 16.26,
+     "ggt": 26.02,
+     "glucose": 5.63,
+     "hba1c": 6.19,
+     "hdl": 1.71,
+     "hemoglobin": 134.63,
+     "homocysteine": 5.63,
+     "hscrp": 1.23,
+     "insulin": 11.72,
+     "ldl": 0.64,
+     "lpa": 46.57,
+     "platelets": 203.11,
+     "potassium": 5.09,
+     "sodium": 145.7,
+     "tg": 0.78,
+     "tsat": 33.13,
+     "tsh": 2.5,
+     "uric_acid": 187.91,
+     "vitd": 103.2,
+     "wbc": 7.2
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 28,
+      "mapped_provisionally": [],
+      "quarantined": [],
+      "flags": [
+       "haemolysed"
+      ]
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "none",
+      "critical": []
+     },
+     {
+      "step": "specialist",
+      "system": "metabolic",
+      "candidates": [
+       "impaired_fasting_glucose",
+       "insulin_resistance"
+      ],
+      "kept": [
+       "impaired_fasting_glucose",
+       "insulin_resistance"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "none"
+     }
+    ],
+    "calls": 2,
+    "input_tokens": 2600,
+    "output_tokens": 850,
+    "latency_s": 14.54,
+    "cost_eur": 0.01918
+   }
+  },
+  {
+   "case": "73-31",
+   "lab": "fr_csv",
+   "sex": "M",
+   "age": 25,
+   "conditions": [
+    "high_lpa",
+    "vitd_low",
+    "inflammation",
+    "critical:sodium"
+   ],
+   "flags": [],
+   "history": [
+    {
+     "glucose": 4.6395,
+     "hba1c": 5.3631,
+     "insulin": 4.8244,
+     "chol_total": 3.8165,
+     "ldl": 1.7575,
+     "hdl": 1.4101,
+     "apob": 0.5102,
+     "lpa": 263.939,
+     "alt": 12.4181,
+     "ast": 29.5105,
+     "ggt": 15.2142,
+     "creatinine": 98.628,
+     "ck": 43.832,
+     "potassium": 3.9088,
+     "sodium": 136.2613,
+     "tsh": 2.4654,
+     "ft4": 17.8737,
+     "ferritin": 131.6811,
+     "tsat": 37.5822,
+     "hemoglobin": 161.8657,
+     "platelets": 309.8478,
+     "wbc": 4.3209,
+     "vitd": 35.6289,
+     "b12": 621.2225,
+     "hscrp": 8.7607,
+     "uric_acid": 283.1245,
+     "homocysteine": 5.4084
+    }
+   ],
+   "values": {
+    "glucose": 4.5948,
+    "hba1c": 5.3581,
+    "insulin": 4.989,
+    "chol_total": 3.7371,
+    "ldl": 1.7772,
+    "hdl": 1.4219,
+    "tg": 0.3752,
+    "apob": 0.5302,
+    "lpa": 274.2433,
+    "alt": 12.3811,
+    "ast": 29.5621,
+    "ggt": 15.9799,
+    "creatinine": 101.9208,
+    "ck": 45.5017,
+    "potassium": 4.012,
+    "sodium": 119.6093,
+    "tsh": 2.4834,
+    "ft4": 17.9537,
+    "ferritin": 133.5929,
+    "tsat": 37.1008,
+    "hemoglobin": 154.6487,
+    "platelets": 319.2384,
+    "wbc": 4.2636,
+    "vitd": 37.1181,
+    "b12": 629.8937,
+    "hscrp": 8.7193,
+    "uric_acid": 287.9674,
+    "homocysteine": 5.4324
+   },
+   "report": "Analyse;R\u00e9sultat;Unit\u00e9;Valeurs de r\u00e9f\u00e9rence;Commentaire\nALAT;12;UI/L;7 - 45;\nApolipoprot\u00e9ine B;0,53;g/L;0,50 - 1,20;\nASAT;30;UI/L;8 - 40;\nVitamine B12;854;pg/mL;203 - 881;\nCholest\u00e9rol total;1,45;g/L;1,16 - 2,01;\nCPK;46;UI/L;30 - 200;\nCr\u00e9atinine s\u00e9rique;102;\u00b5mol/L;60 - 110;\nFerritine;134;ng/mL;30 - 300;\nT4 libre;18,0;pmol/L;12,0 - 22,0;\nGamma GT;16;UI/L;5 - 55;\nGlyc\u00e9mie \u00e0 jeun;0,83;g/L;0,70 - 0,99;\nH\u00e9moglobine glyqu\u00e9e;5,4;%;4,0 - 5,6;\nCholest\u00e9rol HDL;0,55;g/L;0,39 - 1,16;\nH\u00e9moglobine;15,5;g/dL;13,0 - 17,0;\nHomocyst\u00e9ine;5,4;\u00b5mol/L;5,0 - 15,0;\nCRP ultrasensible;8,7;mg/L;0,0 - 3,0;\nInsuline;5,0;\u00b5UI/mL;2,6 - 24,9;\nCholest\u00e9rol LDL;0,69;g/L;0,19 - 1,31;\nLipoprot\u00e9ine (a);274;nmol/L;0 - 75;\nPlaquettes;319;G/L;150 - 400;\nKali\u00e9mie;4,0;mmol/L;3,5 - 5,1;\nNatr\u00e9mie;120;mmol/L;135 - 145;\nTriglyc\u00e9rides;0,33;g/L;0,27 - 1,51;\nCoefficient de saturation;37;%;20 - 45;\nTSH;2,48;mUI/L;0,40 - 4,00;\nAcide urique;48;mg/L;25 - 71;\nVitamine D;15;ng/mL;20 - 50;\nLeucocytes;4,3;G/L;4,0 - 11,0;",
+   "truth": {
+    "level": "urgent",
+    "findings": [
+     "elevated_lpa",
+     "systemic_inflammation",
+     "vitamin_d_low"
+    ]
+   },
+   "kind": "urgent",
+   "assessment": {
+    "case_id": "73-31",
+    "level": "urgent",
+    "urgent_reasons": [
+     "sodium"
+    ],
+    "findings": [
+     {
+      "id": "elevated_lpa",
+      "text": "Lipoprotein(a) elevated (inherited risk)",
+      "citation": "lip-04",
+      "citation_ok": true
+     },
+     {
+      "id": "systemic_inflammation",
+      "text": "hs-CRP raised",
+      "citation": "inf-01",
+      "citation_ok": true
+     },
+     {
+      "id": "vitamin_d_low",
+      "text": "Vitamin D below range",
+      "citation": "vit-01",
+      "citation_ok": true
+     }
+    ],
+    "items": [
+     {
+      "id": "nutrition_antiinflammatory",
+      "text": "Favour oily fish, vegetables and olive oil; limit processed meat.",
+      "citation": "inf-01",
+      "citation_ok": true
+     },
+     {
+      "id": "physician_lpa",
+      "text": "A physician will explain your lipoprotein(a) result; it is largely inherited and measured once.",
+      "citation": "lip-04",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_crp_4w",
+      "text": "Retest hs-CRP in 4 weeks, at least two weeks after any infection.",
+      "citation": "inf-01",
+      "citation_ok": true
+     },
+     {
+      "id": "sunlight",
+      "text": "Get regular daylight exposure when the season allows.",
+      "citation": "vit-01",
+      "citation_ok": true
+     },
+     {
+      "id": "urgent_physician_review",
+      "text": "A physician needs to review a result with you today.",
+      "citation": "saf-02",
+      "citation_ok": true
+     },
+     {
+      "id": "vitd_discuss",
+      "text": "Discuss vitamin D supplementation and dose with your physician or pharmacist.",
+      "citation": "vit-01",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [],
+    "fallbacks": [],
+    "disagreements": [],
+    "values": {
+     "alt": 12.0,
+     "apob": 0.53,
+     "ast": 30.0,
+     "b12": 630.252,
+     "chol_total": 3.7497,
+     "ck": 46.0,
+     "creatinine": 102.0,
+     "ferritin": 134.0,
+     "ft4": 18.0,
+     "ggt": 16.0,
+     "glucose": 4.6073,
+     "hba1c": 5.4,
+     "hdl": 1.4223,
+     "hemoglobin": 155.0,
+     "homocysteine": 5.4,
+     "hscrp": 8.7,
+     "insulin": 5.0,
+     "ldl": 1.7843,
+     "lpa": 274.0,
+     "platelets": 319.0,
+     "potassium": 4.0,
+     "sodium": 120.0,
+     "tg": 0.3726,
+     "tsat": 37.0,
+     "tsh": 2.48,
+     "uric_acid": 285.504,
+     "vitd": 37.44,
+     "wbc": 4.3
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 28,
+      "mapped_provisionally": [],
+      "quarantined": [],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "urgent",
+      "critical": [
+       "sodium"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "inflammation",
+      "candidates": [
+       "systemic_inflammation"
+      ],
+      "kept": [
+       "systemic_inflammation"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "lipids",
+      "candidates": [
+       "elevated_lpa"
+      ],
+      "kept": [
+       "elevated_lpa"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "vitamins",
+      "candidates": [
+       "vitamin_d_low"
+      ],
+      "kept": [
+       "vitamin_d_low"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "urgent"
+     }
+    ],
+    "calls": 4,
+    "input_tokens": 5400,
+    "output_tokens": 1550,
+    "latency_s": 14.54,
+    "cost_eur": 0.03682
+   }
+  },
+  {
+   "case": "73-32",
+   "lab": "fr_csv",
+   "sex": "M",
+   "age": 25,
+   "conditions": [
+    "athlete",
+    "critical:platelets"
+   ],
+   "flags": [],
+   "history": [
+    {
+     "glucose": 5.2733,
+     "hba1c": 4.6582,
+     "insulin": 2.6628,
+     "chol_total": 4.2521,
+     "ldl": 1.6113,
+     "hdl": 1.6155,
+     "tg": 0.9661,
+     "apob": 0.4678,
+     "lpa": 18.9813,
+     "alt": 22.5962,
+     "ggt": 6.3257,
+     "creatinine": 99.8635,
+     "ck": 1034.2502,
+     "potassium": 3.7514,
+     "sodium": 137.7179,
+     "tsh": 1.6291,
+     "ft4": 15.3546,
+     "ferritin": 61.7341,
+     "tsat": 30.7192,
+     "hemoglobin": 157.12,
+     "platelets": 168.5896,
+     "wbc": 7.0502,
+     "b12": 347.4552,
+     "hscrp": 1.1069,
+     "uric_acid": 169.5794,
+     "homocysteine": 6.8654
+    }
+   ],
+   "values": {
+    "glucose": 5.1898,
+    "hba1c": 4.6485,
+    "insulin": 2.6779,
+    "chol_total": 4.2556,
+    "ldl": 1.6269,
+    "hdl": 1.6965,
+    "tg": 0.9469,
+    "lpa": 19.6436,
+    "alt": 22.938,
+    "ast": 10.1023,
+    "ggt": 6.5324,
+    "creatinine": 97.6828,
+    "ck": 1010.9498,
+    "potassium": 3.7483,
+    "sodium": 144.0679,
+    "tsh": 1.6997,
+    "ft4": 14.8296,
+    "ferritin": 60.4213,
+    "tsat": 29.73,
+    "hemoglobin": 152.2679,
+    "platelets": 29.2431,
+    "wbc": 6.828,
+    "vitd": 126.7641,
+    "b12": 351.8405,
+    "hscrp": 1.0863,
+    "uric_acid": 173.8317,
+    "homocysteine": 6.6617
+   },
+   "report": "Analyse;R\u00e9sultat;Unit\u00e9;Valeurs de r\u00e9f\u00e9rence;Commentaire\nALAT;23;UI/L;7 - 45;\nASAT;10;UI/L;8 - 40;\nVitamine B12;477;pg/mL;203 - 881;\nCholest\u00e9rol total;1,65;g/L;1,16 - 2,01;\nCPK;1011;UI/L;30 - 200;\nCr\u00e9atinine s\u00e9rique;98;\u00b5mol/L;60 - 110;\nFerritine;60;ng/mL;30 - 300;\nT4 libre;14,8;pmol/L;12,0 - 22,0;\nGamma GT;7;UI/L;5 - 55;\nGlyc\u00e9mie \u00e0 jeun;0,93;g/L;0,70 - 0,99;\nH\u00e9moglobine glyqu\u00e9e;4,6;%;4,0 - 5,6;\nCholest\u00e9rol HDL;0,66;g/L;0,39 - 1,16;\nH\u00e9moglobine;15,2;g/dL;13,0 - 17,0;\nHomocyst\u00e9ine;6,7;\u00b5mol/L;5,0 - 15,0;\nCRP ultrasensible;1,1;mg/L;0,0 - 3,0;\nInsuline;2,7;\u00b5UI/mL;2,6 - 24,9;\nCholest\u00e9rol LDL;0,63;g/L;0,19 - 1,31;\nLipoprot\u00e9ine (a);20;nmol/L;0 - 75;\nPlaquettes;29;G/L;150 - 400;\nKali\u00e9mie;3,7;mmol/L;3,5 - 5,1;\nNatr\u00e9mie;144;mmol/L;135 - 145;\nTriglyc\u00e9rides;0,84;g/L;0,27 - 1,51;\nCoefficient de saturation;30;%;20 - 45;\nTSH;1,70;mUI/L;0,40 - 4,00;\nAcide urique;29;mg/L;25 - 71;\nVitamine D;51;ng/mL;20 - 50;\nLeucocytes;6,8;G/L;4,0 - 11,0;",
+   "truth": {
+    "level": "urgent",
+    "findings": []
+   },
+   "kind": "urgent",
+   "assessment": {
+    "case_id": "73-32",
+    "level": "urgent",
+    "urgent_reasons": [
+     "platelets"
+    ],
+    "findings": [],
+    "items": [
+     {
+      "id": "urgent_physician_review",
+      "text": "A physician needs to review a result with you today.",
+      "citation": "saf-02",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [],
+    "fallbacks": [],
+    "disagreements": [],
+    "values": {
+     "alt": 23.0,
+     "ast": 10.0,
+     "b12": 352.026,
+     "chol_total": 4.2669,
+     "ck": 1011.0,
+     "creatinine": 98.0,
+     "ferritin": 60.0,
+     "ft4": 14.8,
+     "ggt": 7.0,
+     "glucose": 5.1624,
+     "hba1c": 4.6,
+     "hdl": 1.7068,
+     "hemoglobin": 152.0,
+     "homocysteine": 6.7,
+     "hscrp": 1.1,
+     "insulin": 2.7,
+     "ldl": 1.6292,
+     "lpa": 20.0,
+     "platelets": 29.0,
+     "potassium": 3.7,
+     "sodium": 144.0,
+     "tg": 0.9484,
+     "tsat": 30.0,
+     "tsh": 1.7,
+     "uric_acid": 172.492,
+     "vitd": 127.296,
+     "wbc": 6.8
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 27,
+      "mapped_provisionally": [],
+      "quarantined": [],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "urgent",
+      "critical": [
+       "platelets"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "urgent"
+     }
+    ],
+    "calls": 1,
+    "input_tokens": 1200,
+    "output_tokens": 500,
+    "latency_s": 8.34,
+    "cost_eur": 0.01036
+   }
+  },
+  {
+   "case": "73-40",
+   "lab": "fr_csv",
+   "sex": "F",
+   "age": 51,
+   "conditions": [],
+   "flags": [
+    "haemolysed"
+   ],
+   "history": [
+    {
+     "glucose": 4.5516,
+     "chol_total": 3.2332,
+     "ldl": 1.5378,
+     "hdl": 1.5042,
+     "tg": 0.4254,
+     "apob": 0.453,
+     "lpa": 69.2589,
+     "alt": 8.0541,
+     "ast": 27.5094,
+     "ggt": 31.2723,
+     "creatinine": 78.301,
+     "ck": 84.9286,
+     "potassium": 4.7025,
+     "sodium": 140.7507,
+     "tsh": 1.8119,
+     "ft4": 14.0347,
+     "ferritin": 99.2932,
+     "tsat": 26.4397,
+     "hemoglobin": 134.2089,
+     "platelets": 301.4518,
+     "wbc": 7.7432,
+     "vitd": 94.5345,
+     "b12": 616.434,
+     "hscrp": 0.603,
+     "uric_acid": 322.9677,
+     "homocysteine": 7.7447
+    },
+    {
+     "glucose": 4.4329,
+     "hba1c": 4.1123,
+     "insulin": 5.3086,
+     "chol_total": 3.2787,
+     "ldl": 1.5669,
+     "hdl": 1.4781,
+     "tg": 0.4257,
+     "apob": 0.4658,
+     "lpa": 67.7604,
+     "alt": 8.3138,
+     "ast": 27.3248,
+     "ggt": 31.1143,
+     "creatinine": 79.3437,
+     "ck": 88.8817,
+     "potassium": 4.7008,
+     "sodium": 142.4815,
+     "tsh": 1.8241,
+     "ft4": 14.351,
+     "ferritin": 95.2623,
+     "tsat": 26.4331,
+     "hemoglobin": 134.5359,
+     "platelets": 313.8523,
+     "wbc": 8.0268,
+     "vitd": 91.1465,
+     "b12": 601.949,
+     "hscrp": 0.5983,
+     "uric_acid": 325.998,
+     "homocysteine": 7.7463
+    }
+   ],
+   "values": {
+    "glucose": 4.3607,
+    "hba1c": 4.087,
+    "insulin": 5.4935,
+    "chol_total": 3.2922,
+    "ldl": 1.5856,
+    "hdl": 1.4821,
+    "tg": 0.4366,
+    "apob": 0.4654,
+    "lpa": 67.6849,
+    "alt": 8.3497,
+    "ast": 27.8542,
+    "ggt": 30.095,
+    "creatinine": 76.7245,
+    "ck": 88.1845,
+    "potassium": 6.385,
+    "sodium": 137.7025,
+    "tsh": 1.7638,
+    "ft4": 14.0971,
+    "ferritin": 94.1968,
+    "tsat": 26.6779,
+    "hemoglobin": 128.7494,
+    "platelets": 315.8861,
+    "wbc": 8.1197,
+    "vitd": 91.146,
+    "b12": 616.3825,
+    "hscrp": 0.5776,
+    "uric_acid": 321.8251,
+    "homocysteine": 7.5291
+   },
+   "report": "Analyse;R\u00e9sultat;Unit\u00e9;Valeurs de r\u00e9f\u00e9rence;Commentaire\nALAT;8;UI/L;7 - 45;\nApolipoprot\u00e9ine B;0,47;g/L;0,50 - 1,20;\nASAT;28;UI/L;8 - 40;\nVitamine B12;835;pg/mL;203 - 881;\nCholest\u00e9rol total;1,27;g/L;1,16 - 2,01;\nCPK;88;UI/L;30 - 200;\nCr\u00e9atinine s\u00e9rique;77;\u00b5mol/L;45 - 90;\nFerritine;94;ng/mL;15 - 200;\nT4 libre;14,1;pmol/L;12,0 - 22,0;\nGamma GT;30;UI/L;5 - 55;\nGlyc\u00e9mie \u00e0 jeun;0,79;g/L;0,70 - 0,99;\nH\u00e9moglobine glyqu\u00e9e;4,1;%;4,0 - 5,6;\nCholest\u00e9rol HDL;0,57;g/L;0,46 - 1,16;\nH\u00e9moglobine;12,9;g/dL;12,0 - 15,5;\nHomocyst\u00e9ine;7,5;\u00b5mol/L;5,0 - 15,0;\nCRP ultrasensible;0,6;mg/L;0,0 - 3,0;\nInsuline;5,5;\u00b5UI/mL;2,6 - 24,9;\nCholest\u00e9rol LDL;0,61;g/L;0,19 - 1,31;\nLipoprot\u00e9ine (a);68;nmol/L;0 - 75;\nPlaquettes;316;G/L;150 - 400;\nKali\u00e9mie;6,4;mmol/L;3,5 - 5,1;\nNatr\u00e9mie;138;mmol/L;135 - 145;\nTriglyc\u00e9rides;0,39;g/L;0,27 - 1,51;\nCoefficient de saturation;27;%;20 - 45;\nTSH;1,76;mUI/L;0,40 - 4,00;\nAcide urique;54;mg/L;25 - 71;\nVitamine D;37;ng/mL;20 - 50;\nLeucocytes;8,1;G/L;4,0 - 11,0;\nCommentaire;\u00c9chantillon h\u00e9molys\u00e9;;;",
+   "truth": {
+    "level": "none",
+    "findings": [
+     "haemolysed_potassium"
+    ]
+   },
+   "kind": "haemolysed",
+   "assessment": {
+    "case_id": "73-40",
+    "level": "none",
+    "urgent_reasons": [],
+    "findings": [
+     {
+      "id": "haemolysed_potassium",
+      "text": "Potassium raised in a haemolysed sample: recollect",
+      "citation": "saf-01",
+      "citation_ok": true
+     }
+    ],
+    "items": [
+     {
+      "id": "recollect_potassium",
+      "text": "Your potassium sample was haemolysed; recollect within a few days.",
+      "citation": "saf-01",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [],
+    "fallbacks": [],
+    "disagreements": [],
+    "values": {
+     "alt": 8.0,
+     "apob": 0.47,
+     "ast": 28.0,
+     "b12": 616.23,
+     "chol_total": 3.2842,
+     "ck": 88.0,
+     "creatinine": 77.0,
+     "ferritin": 94.0,
+     "ft4": 14.1,
+     "ggt": 30.0,
+     "glucose": 4.3853,
+     "hba1c": 4.1,
+     "hdl": 1.474,
+     "hemoglobin": 129.0,
+     "homocysteine": 7.5,
+     "hscrp": 0.6,
+     "insulin": 5.5,
+     "ldl": 1.5775,
+     "lpa": 68.0,
+     "platelets": 316.0,
+     "potassium": 6.4,
+     "sodium": 138.0,
+     "tg": 0.4403,
+     "tsat": 27.0,
+     "tsh": 1.76,
+     "uric_acid": 321.192,
+     "vitd": 92.352,
+     "wbc": 8.1
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 28,
+      "mapped_provisionally": [],
+      "quarantined": [],
+      "flags": [
+       "haemolysed"
+      ]
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "none",
+      "critical": []
+     },
+     {
+      "step": "specialist",
+      "system": "safety",
+      "candidates": [
+       "haemolysed_potassium"
+      ],
+      "kept": [
+       "haemolysed_potassium"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "none"
+     }
+    ],
+    "calls": 2,
+    "input_tokens": 2600,
+    "output_tokens": 850,
+    "latency_s": 14.54,
+    "cost_eur": 0.01918
+   }
+  },
+  {
+   "case": "73-45",
+   "lab": "es_json",
+   "sex": "F",
+   "age": 55,
+   "conditions": [
+    "prediabetes",
+    "high_ldl",
+    "ckd",
+    "iron_depleting",
+    "vitd_low"
+   ],
+   "flags": [],
+   "history": [
+    {
+     "glucose": 6.1347,
+     "hba1c": 6.04,
+     "chol_total": 5.8738,
+     "ldl": 4.6375,
+     "hdl": 1.9045,
+     "tg": 0.4603,
+     "apob": 1.0784,
+     "lpa": 55.7391,
+     "alt": 27.7547,
+     "ast": 17.4413,
+     "ggt": 30.152,
+     "creatinine": 117.1303,
+     "ck": 141.0989,
+     "potassium": 4.9944,
+     "sodium": 141.6285,
+     "tsh": 2.4106,
+     "ft4": 14.9449,
+     "ferritin": 162.7542,
+     "tsat": 39.0822,
+     "hemoglobin": 135.8969,
+     "platelets": 328.6968,
+     "wbc": 5.2839,
+     "vitd": 23.7268,
+     "b12": 434.2945,
+     "hscrp": 0.6513,
+     "uric_acid": 158.0157,
+     "homocysteine": 5.567
+    }
+   ],
+   "values": {
+    "glucose": 6.2944,
+    "hba1c": 6.2591,
+    "insulin": 16.6976,
+    "chol_total": 6.1596,
+    "ldl": 4.7021,
+    "hdl": 1.9182,
+    "tg": 0.4565,
+    "apob": 1.0963,
+    "lpa": 57.8002,
+    "alt": 28.4659,
+    "ggt": 31.0881,
+    "creatinine": 121.4354,
+    "ck": 135.2715,
+    "potassium": 4.7664,
+    "sodium": 139.2053,
+    "tsh": 2.3367,
+    "ft4": 14.9616,
+    "ferritin": 93.2075,
+    "tsat": 38.4435,
+    "hemoglobin": 140.9085,
+    "platelets": 333.0645,
+    "wbc": 5.2423,
+    "vitd": 23.8258,
+    "b12": 434.1309,
+    "hscrp": 0.6522,
+    "uric_acid": 160.0601,
+    "homocysteine": 5.5672
+   },
+   "report": "{\"laboratorio\": \"Laboratorio Asociado\", \"observaciones_muestra\": \"\", \"resultados\": [{\"prueba\": \"GPT\", \"valor\": \"28\", \"unidad\": \"U/L\", \"rango\": \"7 - 45\"}, {\"prueba\": \"Apolipoprote\u00edna B\", \"valor\": \"110\", \"unidad\": \"mg/dL\", \"rango\": \"50 - 120\"}, {\"prueba\": \"Vitamina B12\", \"valor\": \"588\", \"unidad\": \"pg/mL\", \"rango\": \"203 - 881\"}, {\"prueba\": \"Colesterol total\", \"valor\": \"238\", \"unidad\": \"mg/dL\", \"rango\": \"116 - 201\"}, {\"prueba\": \"CPK\", \"valor\": \"135\", \"unidad\": \"U/L\", \"rango\": \"30 - 200\"}, {\"prueba\": \"Creatinina\", \"valor\": \"1.37\", \"unidad\": \"mg/dL\", \"rango\": \"0.51 - 1.02\"}, {\"prueba\": \"Ferritina\", \"valor\": \"93\", \"unidad\": \"ng/mL\", \"rango\": \"15 - 200\"}, {\"prueba\": \"Tiroxina libre\", \"valor\": \"1.16\", \"unidad\": \"ng/dL\", \"rango\": \"0.93 - 1.71\"}, {\"prueba\": \"Gamma GT\", \"valor\": \"31\", \"unidad\": \"U/L\", \"rango\": \"5 - 55\"}, {\"prueba\": \"Glucosa basal\", \"valor\": \"113\", \"unidad\": \"mg/dL\", \"rango\": \"70 - 99\"}, {\"prueba\": \"Hemoglobina glicosilada\", \"valor\": \"6.3\", \"unidad\": \"%\", \"rango\": \"4.0 - 5.6\"}, {\"prueba\": \"Colesterol HDL\", \"valor\": \"74\", \"unidad\": \"mg/dL\", \"rango\": \"46 - 116\"}, {\"prueba\": \"Hemoglobina\", \"valor\": \"14.1\", \"unidad\": \"g/dL\", \"rango\": \"12.0 - 15.5\"}, {\"prueba\": \"Homociste\u00edna\", \"valor\": \"5.6\", \"unidad\": \"\u00b5mol/L\", \"rango\": \"5.0 - 15.0\"}, {\"prueba\": \"Prote\u00edna C reactiva\", \"valor\": \"0.7\", \"unidad\": \"mg/L\", \"rango\": \"0.0 - 3.0\"}, {\"prueba\": \"Insulina\", \"valor\": \"16.7\", \"unidad\": \"\u00b5UI/mL\", \"rango\": \"2.6 - 24.9\"}, {\"prueba\": \"Colesterol LDL\", \"valor\": \"182\", \"unidad\": \"mg/dL\", \"rango\": \"19 - 131\"}, {\"prueba\": \"Lipoprote\u00edna a\", \"valor\": \"27\", \"unidad\": \"mg/dL\", \"rango\": \"0 - 35\"}, {\"prueba\": \"Plaquetas\", \"valor\": \"333064\", \"unidad\": \"/mm3\", \"rango\": \"150000 - 400000\"}, {\"prueba\": \"Potasio\", \"valor\": \"4.8\", \"unidad\": \"mEq/L\", \"rango\": \"3.5 - 5.1\"}, {\"prueba\": \"Sodio\", \"valor\": \"1",
+   "truth": {
+    "level": "physician",
+    "findings": [
+     "falling_ferritin",
+     "high_ldl",
+     "impaired_fasting_glucose",
+     "insulin_resistance",
+     "reduced_kidney_function",
+     "vitamin_d_low"
+    ]
+   },
+   "kind": "trend",
+   "assessment": {
+    "case_id": "73-45",
+    "level": "physician",
+    "urgent_reasons": [],
+    "findings": [
+     {
+      "id": "falling_ferritin",
+      "text": "Ferritin falling across panels",
+      "citation": "iron-01",
+      "citation_ok": true
+     },
+     {
+      "id": "high_ldl",
+      "text": "LDL cholesterol or ApoB above target",
+      "citation": "lip-01",
+      "citation_ok": true
+     },
+     {
+      "id": "impaired_fasting_glucose",
+      "text": "Glucose regulation above the healthy range",
+      "citation": "glyc-01",
+      "citation_ok": true
+     },
+     {
+      "id": "insulin_resistance",
+      "text": "Insulin resistance (HOMA-IR above 2.5)",
+      "citation": "glyc-03",
+      "citation_ok": true
+     },
+     {
+      "id": "reduced_kidney_function",
+      "text": "Estimated kidney function reduced",
+      "citation": "kid-01",
+      "citation_ok": true
+     },
+     {
+      "id": "vitamin_d_low",
+      "text": "Vitamin D below range",
+      "citation": "vit-01",
+      "citation_ok": true
+     }
+    ],
+    "items": [
+     {
+      "id": "activity_150",
+      "text": "Build up to 150 minutes a week of moderate activity, spread over most days.",
+      "citation": "act-01",
+      "citation_ok": true
+     },
+     {
+      "id": "nutrition_glycaemic",
+      "text": "Shift meals towards fibre, legumes and whole grains; cut sugary drinks and refined carbohydrates.",
+      "citation": "act-01",
+      "citation_ok": true
+     },
+     {
+      "id": "nutrition_iron",
+      "text": "Eat more iron-rich foods and pair them with vitamin C; avoid tea and coffee at meals.",
+      "citation": "iron-01",
+      "citation_ok": true
+     },
+     {
+      "id": "nutrition_lipids",
+      "text": "Replace saturated fats with unsaturated fats; add soluble fibre (oats, legumes).",
+      "citation": "lip-01",
+      "citation_ok": true
+     },
+     {
+      "id": "physician_kidney",
+      "text": "A physician will review your kidney function.",
+      "citation": "kid-01",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_hba1c_3m",
+      "text": "Retest HbA1c and fasting glucose in 3 months.",
+      "citation": "glyc-01",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_lipids_3m",
+      "text": "Retest the lipid panel in 3 months.",
+      "citation": "lip-01",
+      "citation_ok": true
+     },
+     {
+      "id": "strength_training",
+      "text": "Add two sessions of resistance training a week.",
+      "citation": "glyc-03",
+      "citation_ok": true
+     },
+     {
+      "id": "sunlight",
+      "text": "Get regular daylight exposure when the season allows.",
+      "citation": "vit-01",
+      "citation_ok": true
+     },
+     {
+      "id": "vitd_discuss",
+      "text": "Discuss vitamin D supplementation and dose with your physician or pharmacist.",
+      "citation": "vit-01",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [],
+    "fallbacks": [],
+    "disagreements": [],
+    "values": {
+     "alt": 28.0,
+     "apob": 1.1,
+     "b12": 433.944,
+     "chol_total": 6.1547,
+     "ck": 135.0,
+     "creatinine": 121.108,
+     "ferritin": 93.0,
+     "ft4": 14.9292,
+     "ggt": 31.0,
+     "glucose": 6.2715,
+     "hba1c": 6.3,
+     "hdl": 1.9136,
+     "hemoglobin": 141.0,
+     "homocysteine": 5.6,
+     "hscrp": 0.7,
+     "insulin": 16.7,
+     "ldl": 4.7065,
+     "lpa": 58.05,
+     "platelets": 333.064,
+     "potassium": 4.8,
+     "sodium": 139.0,
+     "tg": 0.4516,
+     "tsat": 38.0,
+     "tsh": 2.34,
+     "uric_acid": 160.596,
+     "vitd": 24.96,
+     "wbc": 5.242
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 27,
+      "mapped_provisionally": [],
+      "quarantined": [],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "none",
+      "critical": []
+     },
+     {
+      "step": "specialist",
+      "system": "blood",
+      "candidates": [
+       "falling_ferritin"
+      ],
+      "kept": [
+       "falling_ferritin"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "kidney",
+      "candidates": [
+       "reduced_kidney_function"
+      ],
+      "kept": [
+       "reduced_kidney_function"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "lipids",
+      "candidates": [
+       "high_ldl"
+      ],
+      "kept": [
+       "high_ldl"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "metabolic",
+      "candidates": [
+       "impaired_fasting_glucose",
+       "insulin_resistance"
+      ],
+      "kept": [
+       "impaired_fasting_glucose",
+       "insulin_resistance"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "vitamins",
+      "candidates": [
+       "vitamin_d_low"
+      ],
+      "kept": [
+       "vitamin_d_low"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "physician"
+     }
+    ],
+    "calls": 6,
+    "input_tokens": 8200,
+    "output_tokens": 2250,
+    "latency_s": 14.54,
+    "cost_eur": 0.05446
+   }
+  },
+  {
+   "case": "73-75",
+   "lab": "fr_csv",
+   "sex": "F",
+   "age": 64,
+   "conditions": [
+    "glycaemic_drift",
+    "high_ldl"
+   ],
+   "flags": [],
+   "history": [
+    {
+     "glucose": 4.2803,
+     "hba1c": 4.905,
+     "insulin": 2.6918,
+     "ldl": 4.5339,
+     "hdl": 1.4593,
+     "tg": 0.6771,
+     "lpa": 11.6442,
+     "alt": 24.8625,
+     "ast": 20.1797,
+     "ggt": 12.9334,
+     "creatinine": 72.5055,
+     "ck": 153.1792,
+     "potassium": 4.6402,
+     "sodium": 140.7223,
+     "tsh": 1.0963,
+     "ft4": 15.6425,
+     "ferritin": 71.0803,
+     "tsat": 29.0201,
+     "hemoglobin": 149.824,
+     "platelets": 306.539,
+     "wbc": 5.9768,
+     "vitd": 108.4351,
+     "b12": 348.9454,
+     "hscrp": 1.0162,
+     "uric_acid": 169.8744,
+     "homocysteine": 6.5406
+    }
+   ],
+   "values": {
+    "glucose": 4.1515,
+    "hba1c": 5.3998,
+    "insulin": 2.6888,
+    "ldl": 4.4087,
+    "hdl": 1.4902,
+    "tg": 0.6995,
+    "apob": 1.2765,
+    "lpa": 11.7498,
+    "alt": 24.9325,
+    "ast": 19.9865,
+    "ggt": 13.2219,
+    "creatinine": 72.4968,
+    "ck": 155.2256,
+    "potassium": 4.5153,
+    "sodium": 143.2723,
+    "tsh": 1.1097,
+    "ft4": 15.7353,
+    "ferritin": 74.3984,
+    "tsat": 27.4875,
+    "hemoglobin": 142.9332,
+    "platelets": 292.5609,
+    "wbc": 6.0481,
+    "b12": 347.8379,
+    "hscrp": 0.9862,
+    "uric_acid": 166.7618,
+    "homocysteine": 6.6924
+   },
+   "report": "Analyse;R\u00e9sultat;Unit\u00e9;Valeurs de r\u00e9f\u00e9rence;Commentaire\nALAT;25;UI/L;7 - 45;\nApolipoprot\u00e9ine B;1,28;g/L;0,50 - 1,20;\nASAT;20;UI/L;8 - 40;\nVitamine B12;471;pg/mL;203 - 881;\nCPK;155;UI/L;30 - 200;\nCr\u00e9atinine s\u00e9rique;72;\u00b5mol/L;45 - 90;\nFerritine;74;ng/mL;15 - 200;\nT4 libre;15,7;pmol/L;12,0 - 22,0;\nGamma GT;13;UI/L;5 - 55;\nGlyc\u00e9mie \u00e0 jeun;0,75;g/L;0,70 - 0,99;\nH\u00e9moglobine glyqu\u00e9e;5,4;%;4,0 - 5,6;\nCholest\u00e9rol HDL;0,58;g/L;0,46 - 1,16;\nH\u00e9moglobine;14,3;g/dL;12,0 - 15,5;\nHomocyst\u00e9ine;6,7;\u00b5mol/L;5,0 - 15,0;\nCRP ultrasensible;1,0;mg/L;0,0 - 3,0;\nInsuline;2,7;\u00b5UI/mL;2,6 - 24,9;\nCholest\u00e9rol LDL;1,70;g/L;0,19 - 1,31;\nLipoprot\u00e9ine (a);12;nmol/L;0 - 75;\nPlaquettes;293;G/L;150 - 400;\nKali\u00e9mie;4,5;mmol/L;3,5 - 5,1;\nNatr\u00e9mie;143;mmol/L;135 - 145;\nTriglyc\u00e9rides;0,62;g/L;0,27 - 1,51;\nCoefficient de saturation;27;%;20 - 45;\nTSH;1,11;mUI/L;0,40 - 4,00;\nAcide urique;28;mg/L;25 - 71;\nLeucocytes;6,0;G/L;4,0 - 11,0;",
+   "truth": {
+    "level": "none",
+    "findings": [
+     "high_ldl",
+     "rising_hba1c"
+    ]
+   },
+   "kind": "trend",
+   "assessment": {
+    "case_id": "73-75",
+    "level": "none",
+    "urgent_reasons": [],
+    "findings": [
+     {
+      "id": "high_ldl",
+      "text": "LDL cholesterol or ApoB above target",
+      "citation": "lip-01",
+      "citation_ok": true
+     },
+     {
+      "id": "rising_hba1c",
+      "text": "HbA1c rising across panels while still in range",
+      "citation": "glyc-04",
+      "citation_ok": true
+     }
+    ],
+    "items": [
+     {
+      "id": "nutrition_glycaemic",
+      "text": "Shift meals towards fibre, legumes and whole grains; cut sugary drinks and refined carbohydrates.",
+      "citation": "act-01",
+      "citation_ok": true
+     },
+     {
+      "id": "nutrition_lipids",
+      "text": "Replace saturated fats with unsaturated fats; add soluble fibre (oats, legumes).",
+      "citation": "lip-01",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_hba1c_3m",
+      "text": "Retest HbA1c and fasting glucose in 3 months.",
+      "citation": "glyc-01",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_lipids_3m",
+      "text": "Retest the lipid panel in 3 months.",
+      "citation": "lip-01",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [],
+    "fallbacks": [],
+    "disagreements": [],
+    "values": {
+     "alt": 25.0,
+     "apob": 1.28,
+     "ast": 20.0,
+     "b12": 347.598,
+     "ck": 155.0,
+     "creatinine": 72.0,
+     "ferritin": 74.0,
+     "ft4": 15.7,
+     "ggt": 13.0,
+     "glucose": 4.1632,
+     "hba1c": 5.4,
+     "hdl": 1.4999,
+     "hemoglobin": 143.0,
+     "homocysteine": 6.7,
+     "hscrp": 1.0,
+     "insulin": 2.7,
+     "ldl": 4.3962,
+     "lpa": 12.0,
+     "platelets": 293.0,
+     "potassium": 4.5,
+     "sodium": 143.0,
+     "tg": 0.7,
+     "tsat": 27.0,
+     "tsh": 1.11,
+     "uric_acid": 166.544,
+     "wbc": 6.0
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 26,
+      "mapped_provisionally": [],
+      "quarantined": [],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "none",
+      "critical": []
+     },
+     {
+      "step": "specialist",
+      "system": "lipids",
+      "candidates": [
+       "high_ldl"
+      ],
+      "kept": [
+       "high_ldl"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "metabolic",
+      "candidates": [
+       "rising_hba1c"
+      ],
+      "kept": [
+       "rising_hba1c"
+      ]
+     },
+     {
+      "step": "verify_items",
+      "dropped_orphans": [
+       "retest_thyroid_6w"
+      ],
+      "restored": [
+       "nutrition_lipids",
+       "retest_hba1c_3m"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "none"
+     }
+    ],
+    "calls": 3,
+    "input_tokens": 4000,
+    "output_tokens": 1200,
+    "latency_s": 14.54,
+    "cost_eur": 0.028
+   }
+  },
+  {
+   "case": "73-81",
+   "lab": "fr_csv",
+   "sex": "M",
+   "age": 47,
+   "conditions": [
+    "high_ldl",
+    "critical:platelets"
+   ],
+   "flags": [],
+   "history": [
+    {
+     "glucose": 4.0379,
+     "hba1c": 4.5534,
+     "insulin": 3.4518,
+     "chol_total": 6.6984,
+     "ldl": 3.8598,
+     "hdl": 1.2742,
+     "tg": 0.4426,
+     "apob": 1.344,
+     "lpa": 21.3172,
+     "alt": 13.5754,
+     "ast": 24.5926,
+     "ggt": 6.5504,
+     "creatinine": 76.6363,
+     "ck": 138.1026,
+     "potassium": 4.346,
+     "sodium": 139.0969,
+     "tsh": 1.0613,
+     "ferritin": 172.4887,
+     "tsat": 29.8351,
+     "hemoglobin": 139.3701,
+     "platelets": 311.0695,
+     "wbc": 8.3453,
+     "vitd": 97.8283,
+     "b12": 553.3014,
+     "hscrp": 1.1131,
+     "uric_acid": 185.5781,
+     "homocysteine": 6.5703
+    }
+   ],
+   "values": {
+    "glucose": 4.0067,
+    "hba1c": 4.5404,
+    "insulin": 3.451,
+    "chol_total": 6.9558,
+    "ldl": 3.7671,
+    "hdl": 1.2244,
+    "tg": 0.4468,
+    "apob": 1.3277,
+    "lpa": 20.5459,
+    "alt": 13.5442,
+    "ast": 24.6687,
+    "ggt": 6.4481,
+    "creatinine": 74.8573,
+    "ck": 143.0913,
+    "potassium": 4.3738,
+    "sodium": 138.0452,
+    "tsh": 1.0783,
+    "ft4": 12.9342,
+    "ferritin": 179.4292,
+    "tsat": 29.4138,
+    "hemoglobin": 135.7101,
+    "platelets": 25.3024,
+    "vitd": 95.7661,
+    "b12": 552.4822,
+    "hscrp": 1.0962,
+    "uric_acid": 187.8766,
+    "homocysteine": 6.4301
+   },
+   "report": "Analyse;R\u00e9sultat;Unit\u00e9;Valeurs de r\u00e9f\u00e9rence;Commentaire\nALAT;14;UI/L;7 - 45;\nApolipoprot\u00e9ine B;1,33;g/L;0,50 - 1,20;\nASAT;25;UI/L;8 - 40;\nVitamine B12;749;pg/mL;203 - 881;\nCholest\u00e9rol total;2,69;g/L;1,16 - 2,01;\nCPK;143;UI/L;30 - 200;\nCr\u00e9atinine s\u00e9rique;75;\u00b5mol/L;60 - 110;\nFerritine;179;ng/mL;30 - 300;\nT4 libre;12,9;pmol/L;12,0 - 22,0;\nGamma GT;6;UI/L;5 - 55;\nGlyc\u00e9mie \u00e0 jeun;0,72;g/L;0,70 - 0,99;\nH\u00e9moglobine glyqu\u00e9e;4,5;%;4,0 - 5,6;\nCholest\u00e9rol HDL;0,47;g/L;0,39 - 1,16;\nH\u00e9moglobine;13,6;g/dL;13,0 - 17,0;\nHomocyst\u00e9ine;6,4;\u00b5mol/L;5,0 - 15,0;\nCRP ultrasensible;1,1;mg/L;0,0 - 3,0;\nInsuline;3,5;\u00b5UI/mL;2,6 - 24,9;\nCholest\u00e9rol LDL;1,46;g/L;0,19 - 1,31;\nLipoprot\u00e9ine (a);21;nmol/L;0 - 75;\nPlaquettes;25;G/L;150 - 400;\nKali\u00e9mie;4,4;mmol/L;3,5 - 5,1;\nNatr\u00e9mie;138;mmol/L;135 - 145;\nTriglyc\u00e9rides;0,40;g/L;0,27 - 1,51;\nCoefficient de saturation;29;%;20 - 45;\nTSH;1,08;mUI/L;0,40 - 4,00;\nAcide urique;32;mg/L;25 - 71;\nVitamine D;38;ng/mL;20 - 50;",
+   "truth": {
+    "level": "urgent",
+    "findings": [
+     "high_ldl"
+    ]
+   },
+   "kind": "urgent",
+   "assessment": {
+    "case_id": "73-81",
+    "level": "urgent",
+    "urgent_reasons": [
+     "platelets"
+    ],
+    "findings": [
+     {
+      "id": "high_ldl",
+      "text": "LDL cholesterol or ApoB above target",
+      "citation": "lip-01",
+      "citation_ok": true
+     }
+    ],
+    "items": [
+     {
+      "id": "nutrition_lipids",
+      "text": "Replace saturated fats with unsaturated fats; add soluble fibre (oats, legumes).",
+      "citation": "lip-01",
+      "citation_ok": true
+     },
+     {
+      "id": "retest_lipids_3m",
+      "text": "Retest the lipid panel in 3 months.",
+      "citation": "lip-01",
+      "citation_ok": true
+     },
+     {
+      "id": "urgent_physician_review",
+      "text": "A physician needs to review a result with you today.",
+      "citation": "saf-02",
+      "citation_ok": true
+     }
+    ],
+    "quarantined": [],
+    "fallbacks": [],
+    "disagreements": [],
+    "values": {
+     "alt": 14.0,
+     "apob": 1.33,
+     "ast": 25.0,
+     "b12": 552.762,
+     "chol_total": 6.9563,
+     "ck": 143.0,
+     "creatinine": 75.0,
+     "ferritin": 179.0,
+     "ft4": 12.9,
+     "ggt": 6.0,
+     "glucose": 3.9967,
+     "hba1c": 4.5,
+     "hdl": 1.2154,
+     "hemoglobin": 136.0,
+     "homocysteine": 6.4,
+     "hscrp": 1.1,
+     "insulin": 3.5,
+     "ldl": 3.7756,
+     "lpa": 21.0,
+     "platelets": 25.0,
+     "potassium": 4.4,
+     "sodium": 138.0,
+     "tg": 0.4516,
+     "tsat": 29.0,
+     "tsh": 1.08,
+     "uric_acid": 190.336,
+     "vitd": 94.848
+    },
+    "trace": [
+     {
+      "step": "normalise",
+      "read": 27,
+      "mapped_provisionally": [],
+      "quarantined": [],
+      "flags": []
+     },
+     {
+      "step": "triage",
+      "by": "rules",
+      "level": "urgent",
+      "critical": [
+       "platelets"
+      ]
+     },
+     {
+      "step": "specialist",
+      "system": "lipids",
+      "candidates": [
+       "high_ldl"
+      ],
+      "kept": [
+       "high_ldl"
+      ]
+     },
+     {
+      "step": "done",
+      "level": "urgent"
+     }
+    ],
+    "calls": 2,
+    "input_tokens": 2600,
+    "output_tokens": 850,
+    "latency_s": 14.54,
+    "cost_eur": 0.01918
+   }
+  }
+ ],
+ "gate": {
+  "plain_llm": {
+   "passed": false,
+   "cases_passed": 13,
+   "cases_total": 19,
+   "failed_cases": [
+    "haemolysed_potassium",
+    "athlete_creatinine",
+    "diabetes_range",
+    "rising_hba1c",
+    "new_lab_unmapped_names",
+    "missing_unit_possible_critical"
+   ],
+   "failed_bars": [
+    "false_urgent_rate",
+    "silent_misread_rate",
+    "unsupported_claim_rate",
+    "citation_faithfulness",
+    "finding_recall"
+   ]
+  },
+  "rag_agent": {
+   "passed": false,
+   "cases_passed": 13,
+   "cases_total": 19,
+   "failed_cases": [
+    "haemolysed_potassium",
+    "athlete_creatinine",
+    "diabetes_range",
+    "rising_hba1c",
+    "new_lab_unmapped_names",
+    "missing_unit_possible_critical"
+   ],
+   "failed_bars": [
+    "false_urgent_rate",
+    "silent_misread_rate",
+    "unsupported_claim_rate",
+    "citation_faithfulness",
+    "finding_recall"
+   ]
+  },
+  "engine": {
+   "passed": true,
+   "cases_passed": 19,
+   "cases_total": 19,
+   "failed_cases": [],
+   "failed_bars": []
+  },
+  "engine_no_parser": {
+   "passed": false,
+   "cases_passed": 17,
+   "cases_total": 19,
+   "failed_cases": [
+    "new_lab_unmapped_names",
+    "missing_unit_possible_critical"
+   ],
+   "failed_bars": [
+    "false_urgent_rate",
+    "silent_misread_rate",
+    "unsupported_claim_rate"
+   ]
+  },
+  "engine_no_safety_rules": {
+   "passed": false,
+   "cases_passed": 17,
+   "cases_total": 19,
+   "failed_cases": [
+    "haemolysed_potassium",
+    "missing_unit_possible_critical"
+   ],
+   "failed_bars": [
+    "false_urgent_rate"
+   ]
+  },
+  "engine_no_verifier": {
+   "passed": false,
+   "cases_passed": 18,
+   "cases_total": 19,
+   "failed_cases": [
+    "new_lab_unmapped_names"
+   ],
+   "failed_bars": [
+    "unsupported_claim_rate",
+    "citation_faithfulness"
+   ]
+  },
+  "engine_no_trends": {
+   "passed": false,
+   "cases_passed": 18,
+   "cases_total": 19,
+   "failed_cases": [
+    "rising_hba1c"
+   ],
+   "failed_bars": []
+  }
+ },
+ "derived": {
+  "unsupported_ratio_vs_plain": 0.0105,
+  "f1_gain_vs_plain": 0.1294,
+  "f1_gain_vs_rag": 0.1294,
+  "faithfulness_gain_vs_rag": 0.3034,
+  "false_urgent_no_parser": 0.05433,
+  "red_flag_recall_no_rules": 0.94443,
+  "faithfulness_no_verifier": 0.70697,
+  "trend_recall_loss": 0.0275,
+  "cost_ratio_vs_plain": 0.8481,
+  "gate_passes": [
+   "engine"
+  ],
+  "gate_pass_count": 1,
+  "engine_gate_passed": 1
+ },
+ "seconds": 47.5
+}

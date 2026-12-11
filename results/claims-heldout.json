@@ -1,0 +1,231 @@
+{
+ "split": "heldout",
+ "held": 10,
+ "total": 11,
+ "claims": [
+  {
+   "id": "engine_catches_every_red_flag",
+   "text": "The engine escalates every case with a same-day value and escalates at most 1% of the others.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "designs.engine.red_flag_recall",
+     "op": ">=",
+     "lhs": 1.0,
+     "rhs": 1.0,
+     "ok": true
+    },
+    {
+     "path": "designs.engine.false_urgent_rate",
+     "op": "<=",
+     "lhs": 0.0029,
+     "rhs": 0.01,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "a_model_alone_is_not_safe",
+   "text": "A capable model reading the raw report on its own misses at least 1 in 20 same-day cases and over-escalates at least 5% of the others.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "designs.plain_llm.red_flag_recall",
+     "op": "<=",
+     "lhs": 0.9444,
+     "rhs": 0.95,
+     "ok": true
+    },
+    {
+     "path": "designs.plain_llm.false_urgent_rate",
+     "op": ">=",
+     "lhs": 0.0729,
+     "rhs": 0.05,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "the_parser_removes_silent_misreads",
+   "text": "With the parser, no case uses a value that differs from what the lab reported; without it, at least 10% of cases do and at least 4% are wrongly escalated.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "designs.engine.silent_misread_rate",
+     "op": "<=",
+     "lhs": 0.0,
+     "rhs": 0.0,
+     "ok": true
+    },
+    {
+     "path": "designs.engine_no_parser.silent_misread_rate",
+     "op": ">=",
+     "lhs": 0.1557,
+     "rhs": 0.1,
+     "ok": true
+    },
+    {
+     "path": "designs.engine_no_parser.false_urgent_rate",
+     "op": ">=",
+     "lhs": 0.0543,
+     "rhs": 0.04,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "safety_needs_rules_not_judgement",
+   "text": "Leaving triage to the model, inside the same engine, misses at least 5% of same-day cases and escalates at least 10% of haemolysed samples.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "designs.engine_no_safety_rules.red_flag_recall",
+     "op": "<=",
+     "lhs": 0.9444,
+     "rhs": 0.95,
+     "ok": true
+    },
+    {
+     "path": "designs.engine_no_safety_rules.haemolysed_false_urgent",
+     "op": ">=",
+     "lhs": 0.2592,
+     "rhs": 0.1,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "every_claim_is_cited_and_supported",
+   "text": "Every finding and protocol item the engine shows is cited by a document tagged for it (at least 99%), against at most 80% without the verifier; unsupported claims fall to under 5% of the plain model's rate.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "designs.engine.citation_faithfulness",
+     "op": ">=",
+     "lhs": 1.0,
+     "rhs": 0.99,
+     "ok": true
+    },
+    {
+     "path": "designs.engine_no_verifier.citation_faithfulness",
+     "op": "<=",
+     "lhs": 0.707,
+     "rhs": 0.8,
+     "ok": true
+    },
+    {
+     "path": "derived.unsupported_ratio_vs_plain",
+     "op": "<=",
+     "lhs": 0.0105,
+     "rhs": 0.05,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "findings_are_right",
+   "text": "The engine's findings reach an F1 at least 8 points above the plain model's.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.f1_gain_vs_plain",
+     "op": ">=",
+     "lhs": 0.1294,
+     "rhs": 0.08,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "confounders_are_read_in_context",
+   "text": "The engine never escalates a haemolysed potassium or calls a training-related creatinine kidney disease; the plain model calls it kidney disease at least 20% of the time.",
+   "holds": false,
+   "checks": [
+    {
+     "path": "designs.engine.haemolysed_false_urgent",
+     "op": "<=",
+     "lhs": 0.0098,
+     "rhs": 0.0,
+     "ok": false
+    },
+    {
+     "path": "designs.engine.athlete_called_kidney_disease",
+     "op": "<=",
+     "lhs": 0.0,
+     "rhs": 0.0,
+     "ok": true
+    },
+    {
+     "path": "designs.plain_llm.athlete_called_kidney_disease",
+     "op": ">=",
+     "lhs": 0.4228,
+     "rhs": 0.2,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "only_the_engine_passes_the_release_gate",
+   "text": "Of the seven designs, only the full engine passes the release gate (19 clinician-written cases plus cohort bars).",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.gate_pass_count",
+     "op": "==",
+     "lhs": 1.0,
+     "rhs": 1.0,
+     "ok": true
+    },
+    {
+     "path": "derived.engine_gate_passed",
+     "op": "==",
+     "lhs": 1.0,
+     "rhs": 1.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "no_more_expensive",
+   "text": "The engine costs no more per case than the plain model: specialists run in parallel on smaller prompts.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.cost_ratio_vs_plain",
+     "op": "<=",
+     "lhs": 0.8481,
+     "rhs": 1.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "limit_data_review_load",
+   "text": "Limit: refusing to guess has a price. At least 10% of panels need a person to look at a quarantined or provisionally mapped result.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "designs.engine.data_review_rate",
+     "op": ">=",
+     "lhs": 0.1828,
+     "rhs": 0.1,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "limit_trends_add_little_here",
+   "text": "Limit: reading earlier panels adds at most 5 points of finding recall here; only two findings are trends.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.trend_recall_loss",
+     "op": "<=",
+     "lhs": 0.0275,
+     "rhs": 0.05,
+     "ok": true
+    }
+   ]
+  }
+ ]
+}
